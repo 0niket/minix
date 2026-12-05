@@ -1,0 +1,32 @@
+{
+  "format": 1,
+  "format_first_release": "0.0.4",
+  "principle_id": "engineering-constraints",
+  "status": "completed",
+  "map_version": "2033d82fefe7f10faa4bcfdf16f74502b94640018a421e9c4887d28ee242dec1",
+  "base_commit": "61f0383683162a8dc7080106aef50cfb100947a7",
+  "audited_at": "2026-12-05T07:00:41Z",
+  "members": {
+    "AGENTS.md@Find where work waits, measure the bottleneck,": {
+      "sha256": "5900744caa0a00e0d7e459f160be2859d15ec748175f922c1716a56a81257926",
+      "assessment": {
+        "assessed_at": "2026-12-05T07:00:41Z",
+        "assessment": "The project working agreement gives the agent an actionable instruction for constraints. The passage earns its place in the shared session instructions.",
+        "delivery": "not_observed",
+        "evidence": [
+          {
+            "path": "AGENTS.md",
+            "starting_at": "Find where work waits, measure the bottleneck,"
+          }
+        ],
+        "evidence_sha256": [
+          "5900744caa0a00e0d7e459f160be2859d15ec748175f922c1716a56a81257926"
+        ],
+        "entry_sha256": "10e5c55be02ec9cff8352c358316112b8c19096099957551a2922d3b261f4156",
+        "loads_sha256": "46f6d1b671d3df14bd097b41f5481470a596ae50826e4a90657dc2874cc21e25"
+      }
+    }
+  },
+  "findings": [],
+  "judged_against": "5e015c65cbba33de8032bc41831bd15b3cae9fdc6c269e5bbf4c32f9c94785a7"
+}

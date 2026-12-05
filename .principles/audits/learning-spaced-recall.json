@@ -1,0 +1,89 @@
+{
+  "format": 1,
+  "format_first_release": "0.0.4",
+  "principle_id": "learning-spaced-recall",
+  "status": "completed",
+  "map_version": "2707ef7d171aabbd0a7b893c44e149c9b9536f2b9619676be661fc02ae5c8fd2",
+  "base_commit": "61f0383683162a8dc7080106aef50cfb100947a7",
+  "audited_at": "2026-12-05T07:01:40Z",
+  "members": {
+    "AGENTS.md@- **Spaced retrieval.** Ask for an answer": {
+      "sha256": "3514a4fc1f95654e055e5d772246c06e8541c41cdacaf2475346bac360a4401f",
+      "assessment": {
+        "assessed_at": "2026-12-05T07:01:40Z",
+        "assessment": "The project working agreement gives the agent an actionable instruction for spaced recall. The passage earns its place in the shared session instructions.",
+        "delivery": "not_observed",
+        "evidence": [
+          {
+            "path": "AGENTS.md",
+            "starting_at": "- **Spaced retrieval.** Ask for an answer"
+          }
+        ],
+        "evidence_sha256": [
+          "3514a4fc1f95654e055e5d772246c06e8541c41cdacaf2475346bac360a4401f"
+        ],
+        "entry_sha256": "388d3453278a12f80f3e1aa573109cf0a627086cb3767121a8bb0e4f4d4c5070",
+        "loads_sha256": "46f6d1b671d3df14bd097b41f5481470a596ae50826e4a90657dc2874cc21e25"
+      }
+    },
+    "AGENTS.md@Use retrieval across sessions. Ask a short": {
+      "sha256": "5b2aea0634a12316cb2b6630cc9f3efa75a47c9553e21e1519475e64775b065c",
+      "assessment": {
+        "assessed_at": "2026-12-05T07:01:40Z",
+        "assessment": "The project working agreement gives the agent an actionable instruction for spaced recall. The passage earns its place in the shared session instructions.",
+        "delivery": "not_observed",
+        "evidence": [
+          {
+            "path": "AGENTS.md",
+            "starting_at": "Use retrieval across sessions. Ask a short"
+          }
+        ],
+        "evidence_sha256": [
+          "5b2aea0634a12316cb2b6630cc9f3efa75a47c9553e21e1519475e64775b065c"
+        ],
+        "entry_sha256": "cd39a023f21e2906d6551ec26fe44f4d1fdd5e2d3bac3eb70971c64fdbd43db5",
+        "loads_sha256": "46f6d1b671d3df14bd097b41f5481470a596ae50826e4a90657dc2874cc21e25"
+      }
+    },
+    "CLAUDE.md@Follow the book in printed section order.": {
+      "sha256": "5335a1ae0970b232235ba172d32780743aa4ddd20c9ed2667b79d9963d8be39e",
+      "assessment": {
+        "assessed_at": "2026-12-05T07:01:40Z",
+        "assessment": "The short session summary reinforces spaced recall. The passage earns its place in the shared session instructions.",
+        "delivery": "not_observed",
+        "evidence": [
+          {
+            "path": "CLAUDE.md",
+            "starting_at": "Follow the book in printed section order."
+          }
+        ],
+        "evidence_sha256": [
+          "5335a1ae0970b232235ba172d32780743aa4ddd20c9ed2667b79d9963d8be39e"
+        ],
+        "entry_sha256": "012e224cf2336ed2d6925301eb93a445d4f359f003246bb4656c6fd377c536d6",
+        "loads_sha256": "99d9583b47e7a048e2a0cd1b087904ee43e55dadf0683169c318e280d969be57"
+      }
+    },
+    "README.md@**Teacher mode.** The AI introduces one idea,": {
+      "sha256": "69a91cb5397c607d1f5a05f620e939c30c0c17a0d5d3a927d8c63f1448b424ed",
+      "assessment": {
+        "assessed_at": "2026-12-05T07:01:40Z",
+        "assessment": "The project contract gives the pair an on-demand reference for spaced recall. The passage is consulted alongside the story.",
+        "delivery": "not_observed",
+        "evidence": [
+          {
+            "path": "README.md",
+            "starting_at": "**Teacher mode.** The AI introduces one idea,"
+          }
+        ],
+        "evidence_sha256": [
+          "69a91cb5397c607d1f5a05f620e939c30c0c17a0d5d3a927d8c63f1448b424ed"
+        ],
+        "entry_sha256": "e4ca01625bf80bb51a9595214be750999be6218706510dde45c9e5e34915c450",
+        "loads_sha256": "46f6d1b671d3df14bd097b41f5481470a596ae50826e4a90657dc2874cc21e25"
+      }
+    }
+  },
+  "findings": [],
+  "judged_against": "f2f4f88ea154ea3e8a6fa761f3c8ef2d9cd15a31f0aa94b195b05b3eb83aa081"
+}

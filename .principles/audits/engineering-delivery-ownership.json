@@ -1,0 +1,70 @@
+{
+  "format": 1,
+  "format_first_release": "0.0.4",
+  "principle_id": "engineering-delivery-ownership",
+  "status": "completed",
+  "map_version": "b0f7faa3af16a509d99a9965356904370b31558f8fa85ac87b5c8484ff5c8321",
+  "base_commit": "61f0383683162a8dc7080106aef50cfb100947a7",
+  "audited_at": "2026-12-05T07:00:43Z",
+  "members": {
+    "AGENTS.md@Close by showing the actual result, one": {
+      "sha256": "a615a13f7c55f3480e72f716d781358c5fb56012a52216926a7a7091e2147a02",
+      "assessment": {
+        "assessed_at": "2026-12-05T07:00:43Z",
+        "assessment": "The project working agreement gives the agent an actionable instruction for delivery ownership. The passage earns its place in the shared session instructions.",
+        "delivery": "not_observed",
+        "evidence": [
+          {
+            "path": "AGENTS.md",
+            "starting_at": "Close by showing the actual result, one"
+          }
+        ],
+        "evidence_sha256": [
+          "a615a13f7c55f3480e72f716d781358c5fb56012a52216926a7a7091e2147a02"
+        ],
+        "entry_sha256": "4bfe8703010a64d850c1a6d0c9876dcf8f26be1867d901b88ff6390c4811f7b0",
+        "loads_sha256": "46f6d1b671d3df14bd097b41f5481470a596ae50826e4a90657dc2874cc21e25"
+      }
+    },
+    "AGENTS.md@Own the engineering through build, run, debug,": {
+      "sha256": "b4b4cf4b7c76d4b377a30e97ac30defe5f8606fc28da6e7787fb9e17d7933dc7",
+      "assessment": {
+        "assessed_at": "2026-12-05T07:00:43Z",
+        "assessment": "The project working agreement gives the agent an actionable instruction for delivery ownership. The passage earns its place in the shared session instructions.",
+        "delivery": "not_observed",
+        "evidence": [
+          {
+            "path": "AGENTS.md",
+            "starting_at": "Own the engineering through build, run, debug,"
+          }
+        ],
+        "evidence_sha256": [
+          "b4b4cf4b7c76d4b377a30e97ac30defe5f8606fc28da6e7787fb9e17d7933dc7"
+        ],
+        "entry_sha256": "309f74c47df873dc6ff894f3e2fb392405cf948e80bf901ab95e383f32ed8e11",
+        "loads_sha256": "46f6d1b671d3df14bd097b41f5481470a596ae50826e4a90657dc2874cc21e25"
+      }
+    },
+    "README.md@**Executioner mode.** Once the learner can explain": {
+      "sha256": "6088b6387794bc44020c83cbe860480346706e45c8c4889fcfe53ae4638cf5fa",
+      "assessment": {
+        "assessed_at": "2026-12-05T07:00:43Z",
+        "assessment": "The project contract gives the pair an on-demand reference for delivery ownership. The passage is consulted alongside the story.",
+        "delivery": "not_observed",
+        "evidence": [
+          {
+            "path": "README.md",
+            "starting_at": "**Executioner mode.** Once the learner can explain"
+          }
+        ],
+        "evidence_sha256": [
+          "6088b6387794bc44020c83cbe860480346706e45c8c4889fcfe53ae4638cf5fa"
+        ],
+        "entry_sha256": "5ebee008bffc6020f811da89e45557325c64387b4792b6d8a094716679737a3c",
+        "loads_sha256": "46f6d1b671d3df14bd097b41f5481470a596ae50826e4a90657dc2874cc21e25"
+      }
+    }
+  },
+  "findings": [],
+  "judged_against": "7505148afb67a373ae6199c10d3123bf75d169c0b77e71fc1b3a8eb39954b359"
+}

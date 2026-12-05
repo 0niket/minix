@@ -1,0 +1,51 @@
+{
+  "format": 1,
+  "format_first_release": "0.0.4",
+  "principle_id": "engineering-planning",
+  "status": "completed",
+  "map_version": "1b98e5e1384557c79e0dee280c262802c38862224d37d01a2d9ea5cffd58a946",
+  "base_commit": "61f0383683162a8dc7080106aef50cfb100947a7",
+  "audited_at": "2026-12-05T07:01:06Z",
+  "members": {
+    "AGENTS.md@Find where work waits, measure the bottleneck,": {
+      "sha256": "5900744caa0a00e0d7e459f160be2859d15ec748175f922c1716a56a81257926",
+      "assessment": {
+        "assessed_at": "2026-12-05T07:01:06Z",
+        "assessment": "The project working agreement gives the agent an actionable instruction for planning. The passage earns its place in the shared session instructions.",
+        "delivery": "not_observed",
+        "evidence": [
+          {
+            "path": "AGENTS.md",
+            "starting_at": "Find where work waits, measure the bottleneck,"
+          }
+        ],
+        "evidence_sha256": [
+          "5900744caa0a00e0d7e459f160be2859d15ec748175f922c1716a56a81257926"
+        ],
+        "entry_sha256": "10e5c55be02ec9cff8352c358316112b8c19096099957551a2922d3b261f4156",
+        "loads_sha256": "46f6d1b671d3df14bd097b41f5481470a596ae50826e4a90657dc2874cc21e25"
+      }
+    },
+    "AGENTS.md@| Weekly cycle, quarterly cycle, slack |": {
+      "sha256": "0201c1bf232415752560ee1d52e91a2b89ebe332907e02d4316152d4f323da8d",
+      "assessment": {
+        "assessed_at": "2026-12-05T07:01:06Z",
+        "assessment": "The project working agreement gives the agent an actionable instruction for planning. The passage earns its place in the shared session instructions.",
+        "delivery": "not_observed",
+        "evidence": [
+          {
+            "path": "AGENTS.md",
+            "starting_at": "| Weekly cycle, quarterly cycle, slack |"
+          }
+        ],
+        "evidence_sha256": [
+          "0201c1bf232415752560ee1d52e91a2b89ebe332907e02d4316152d4f323da8d"
+        ],
+        "entry_sha256": "57f06c355188d081897ad4a89aece256719daafc3dc9b4c89ac0b5425bcde727",
+        "loads_sha256": "46f6d1b671d3df14bd097b41f5481470a596ae50826e4a90657dc2874cc21e25"
+      }
+    }
+  },
+  "findings": [],
+  "judged_against": "33dc3d1faa44ab6dca258ee39a9b326dbe662cd8dd6d940a522f182d01764562"
+}

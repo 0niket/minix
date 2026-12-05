@@ -1,0 +1,70 @@
+{
+  "format": 1,
+  "format_first_release": "0.0.4",
+  "principle_id": "engineering-scope",
+  "status": "completed",
+  "map_version": "9984cb36f93be766d03474aaa08456180517447133207872e59f126906d0a23b",
+  "base_commit": "61f0383683162a8dc7080106aef50cfb100947a7",
+  "audited_at": "2026-12-05T07:01:17Z",
+  "members": {
+    "AGENTS.md@| Failure, redundancy, quality | Learn from": {
+      "sha256": "7ff963232c1dea709fca594b81c1880b86be973e914e4f0e3046c344df5af21d",
+      "assessment": {
+        "assessed_at": "2026-12-05T07:01:17Z",
+        "assessment": "The project working agreement gives the agent an actionable instruction for scope. The passage earns its place in the shared session instructions.",
+        "delivery": "not_observed",
+        "evidence": [
+          {
+            "path": "AGENTS.md",
+            "starting_at": "| Failure, redundancy, quality | Learn from"
+          }
+        ],
+        "evidence_sha256": [
+          "7ff963232c1dea709fca594b81c1880b86be973e914e4f0e3046c344df5af21d"
+        ],
+        "entry_sha256": "c2b00cf93668de768d13dc9e24776fc677fb9461fd93908b6b0bf8a44f1d2514",
+        "loads_sha256": "46f6d1b671d3df14bd097b41f5481470a596ae50826e4a90657dc2874cc21e25"
+      }
+    },
+    "AGENTS.md@| Real customer involvement, negotiated scope contract": {
+      "sha256": "0659e282dff530f87781433ca22e773ccfd64b55a577ebf8ad1ac70765c8a5fc",
+      "assessment": {
+        "assessed_at": "2026-12-05T07:01:17Z",
+        "assessment": "The project working agreement gives the agent an actionable instruction for scope. The passage earns its place in the shared session instructions.",
+        "delivery": "not_observed",
+        "evidence": [
+          {
+            "path": "AGENTS.md",
+            "starting_at": "| Real customer involvement, negotiated scope contract"
+          }
+        ],
+        "evidence_sha256": [
+          "0659e282dff530f87781433ca22e773ccfd64b55a577ebf8ad1ac70765c8a5fc"
+        ],
+        "entry_sha256": "de4b211a0f4a2c29976dc9ed51b316d81d06b5a021631c06f367c5f2782b9dfa",
+        "loads_sha256": "46f6d1b671d3df14bd097b41f5481470a596ae50826e4a90657dc2874cc21e25"
+      }
+    },
+    "AGENTS.md@| Weekly cycle, quarterly cycle, slack |": {
+      "sha256": "0201c1bf232415752560ee1d52e91a2b89ebe332907e02d4316152d4f323da8d",
+      "assessment": {
+        "assessed_at": "2026-12-05T07:01:17Z",
+        "assessment": "The project working agreement gives the agent an actionable instruction for scope. The passage earns its place in the shared session instructions.",
+        "delivery": "not_observed",
+        "evidence": [
+          {
+            "path": "AGENTS.md",
+            "starting_at": "| Weekly cycle, quarterly cycle, slack |"
+          }
+        ],
+        "evidence_sha256": [
+          "0201c1bf232415752560ee1d52e91a2b89ebe332907e02d4316152d4f323da8d"
+        ],
+        "entry_sha256": "57f06c355188d081897ad4a89aece256719daafc3dc9b4c89ac0b5425bcde727",
+        "loads_sha256": "46f6d1b671d3df14bd097b41f5481470a596ae50826e4a90657dc2874cc21e25"
+      }
+    }
+  },
+  "findings": [],
+  "judged_against": "ae97a22528bc4833ae4b3d0cb1ef44da9e783fbf2adce9c744bc5d84f82cfeaa"
+}

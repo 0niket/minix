@@ -1,0 +1,68 @@
+{
+  "format": 6,
+  "format_first_release": "0.1.7",
+  "principle_id": "engineering-guest-isolation",
+  "status": "completed",
+  "map_version": "87ea9ee3d5226d5db0ab8c53c96bb8de225df770036e32a4625051d933b7a881",
+  "base_commit": "61f0383683162a8dc7080106aef50cfb100947a7",
+  "audited_at": "2026-12-05T07:00:55Z",
+  "members": {
+    "README.md@Every guest test will have a host-side": {
+      "sha256": "50c874ccbc9e052e74d8d69f5ac2537e66615479f1498c3817dce00f1d263c1c",
+      "assessment": {
+        "assessed_at": "2026-12-05T07:00:54Z",
+        "assessment": "The project contract gives the pair an on-demand reference for guest isolation. The passage is consulted alongside the story.",
+        "delivery": "not_observed",
+        "evidence": [
+          {
+            "path": "README.md",
+            "starting_at": "Every guest test will have a host-side"
+          }
+        ],
+        "evidence_sha256": [
+          "50c874ccbc9e052e74d8d69f5ac2537e66615479f1498c3817dce00f1d263c1c"
+        ],
+        "entry_sha256": "bef587ba72b544462ae9cb39363a4694464d3afa023db0f6e4ce031087b2f926",
+        "loads_sha256": "46f6d1b671d3df14bd097b41f5481470a596ae50826e4a90657dc2874cc21e25"
+      }
+    },
+    "README.md@With that path working, we exercise two": {
+      "sha256": "aabbc4400f0b2244556cfdc3749dd6f1bbe18dcaa321cb09c2d7dd0187e5793c",
+      "assessment": {
+        "assessed_at": "2026-12-05T07:00:54Z",
+        "assessment": "The project contract gives the pair an on-demand reference for guest isolation. The passage is consulted alongside the story.",
+        "delivery": "not_observed",
+        "evidence": [
+          {
+            "path": "README.md",
+            "starting_at": "With that path working, we exercise two"
+          }
+        ],
+        "evidence_sha256": [
+          "aabbc4400f0b2244556cfdc3749dd6f1bbe18dcaa321cb09c2d7dd0187e5793c"
+        ],
+        "entry_sha256": "2d58f5117f454fa6c84b60861cbe94f2d033a3a65dd97d72e1223e53cb6f6d15",
+        "loads_sha256": "46f6d1b671d3df14bd097b41f5481470a596ae50826e4a90657dc2874cc21e25"
+      }
+    }
+  },
+  "findings": [
+    {
+      "id": "F1",
+      "member_ids": [
+        "README.md@With that path working, we exercise two"
+      ],
+      "problem": "The planned behavior has no executable check in the current repository.",
+      "evidence": [
+        {
+          "path": "README.md",
+          "starting_at": "With that path working, we exercise two"
+        }
+      ],
+      "action": "deferred",
+      "reason": "The project is at the design stage. Verify this property when the relevant harness path exists.",
+      "check_to_add": "Exercise the runner with a looping guest and verify disk isolation on the next run."
+    }
+  ],
+  "judged_against": "be36851b87e8400eb6c6139fa5648883ca27ed00650e4075e691782a3bf52316"
+}

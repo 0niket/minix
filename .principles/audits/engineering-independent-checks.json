@@ -1,0 +1,87 @@
+{
+  "format": 6,
+  "format_first_release": "0.1.7",
+  "principle_id": "engineering-independent-checks",
+  "status": "completed",
+  "map_version": "8ddca881a98e7d05aea79abb887066dbe7100f2a18bafb3866c845c7dcd40c6b",
+  "base_commit": "61f0383683162a8dc7080106aef50cfb100947a7",
+  "audited_at": "2026-12-05T07:00:57Z",
+  "members": {
+    "AGENTS.md@| Failure, redundancy, quality | Learn from": {
+      "sha256": "7ff963232c1dea709fca594b81c1880b86be973e914e4f0e3046c344df5af21d",
+      "assessment": {
+        "assessed_at": "2026-12-05T07:00:56Z",
+        "assessment": "The project working agreement gives the agent an actionable instruction for independent checks. The passage earns its place in the shared session instructions.",
+        "delivery": "not_observed",
+        "evidence": [
+          {
+            "path": "AGENTS.md",
+            "starting_at": "| Failure, redundancy, quality | Learn from"
+          }
+        ],
+        "evidence_sha256": [
+          "7ff963232c1dea709fca594b81c1880b86be973e914e4f0e3046c344df5af21d"
+        ],
+        "entry_sha256": "c2b00cf93668de768d13dc9e24776fc677fb9461fd93908b6b0bf8a44f1d2514",
+        "loads_sha256": "46f6d1b671d3df14bd097b41f5481470a596ae50826e4a90657dc2874cc21e25"
+      }
+    },
+    "README.md@Checks accumulate with the system. Compiler and": {
+      "sha256": "84983412dbfc564b0ecf869115e085fade0d2b51180f233ef616617da932d9ac",
+      "assessment": {
+        "assessed_at": "2026-12-05T07:00:56Z",
+        "assessment": "The project contract gives the pair an on-demand reference for independent checks. The passage is consulted alongside the story.",
+        "delivery": "not_observed",
+        "evidence": [
+          {
+            "path": "README.md",
+            "starting_at": "Checks accumulate with the system. Compiler and"
+          }
+        ],
+        "evidence_sha256": [
+          "84983412dbfc564b0ecf869115e085fade0d2b51180f233ef616617da932d9ac"
+        ],
+        "entry_sha256": "3a781db34f11bac2a3036e5c2dda596b79dbfa965037c70b72b33d4f44916df7",
+        "loads_sha256": "46f6d1b671d3df14bd097b41f5481470a596ae50826e4a90657dc2874cc21e25"
+      }
+    },
+    "README.md@With that path working, we exercise two": {
+      "sha256": "aabbc4400f0b2244556cfdc3749dd6f1bbe18dcaa321cb09c2d7dd0187e5793c",
+      "assessment": {
+        "assessed_at": "2026-12-05T07:00:56Z",
+        "assessment": "The project contract gives the pair an on-demand reference for independent checks. The passage is consulted alongside the story.",
+        "delivery": "not_observed",
+        "evidence": [
+          {
+            "path": "README.md",
+            "starting_at": "With that path working, we exercise two"
+          }
+        ],
+        "evidence_sha256": [
+          "aabbc4400f0b2244556cfdc3749dd6f1bbe18dcaa321cb09c2d7dd0187e5793c"
+        ],
+        "entry_sha256": "2d58f5117f454fa6c84b60861cbe94f2d033a3a65dd97d72e1223e53cb6f6d15",
+        "loads_sha256": "46f6d1b671d3df14bd097b41f5481470a596ae50826e4a90657dc2874cc21e25"
+      }
+    }
+  },
+  "findings": [
+    {
+      "id": "F1",
+      "member_ids": [
+        "README.md@With that path working, we exercise two"
+      ],
+      "problem": "The planned behavior has no executable check in the current repository.",
+      "evidence": [
+        {
+          "path": "README.md",
+          "starting_at": "With that path working, we exercise two"
+        }
+      ],
+      "action": "deferred",
+      "reason": "The project is at the design stage. Verify this property when the relevant harness path exists.",
+      "check_to_add": "Validate image layout and stop the matching debugger at a named fixture instruction."
+    }
+  ],
+  "judged_against": "c7f986fe2f80f2b7cf5907de6271651bcf352c2d828cfbb322d832c28755ffeb"
+}

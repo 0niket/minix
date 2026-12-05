@@ -1,0 +1,51 @@
+{
+  "format": 1,
+  "format_first_release": "0.0.4",
+  "principle_id": "engineering-earned-abstractions",
+  "status": "completed",
+  "map_version": "94ad20a84a7f2bf5f173f56334435f11fe965c1d565cffb6f37584040744e633",
+  "base_commit": "61f0383683162a8dc7080106aef50cfb100947a7",
+  "audited_at": "2026-12-05T07:00:48Z",
+  "members": {
+    "AGENTS.md@10. Minimize the work needed to learn": {
+      "sha256": "b4a63b4b0339f463a00f15c22e7335b7e9f4dab01072f9343a5de409f81a6ac6",
+      "assessment": {
+        "assessed_at": "2026-12-05T07:00:48Z",
+        "assessment": "The project working agreement gives the agent an actionable instruction for earned abstractions. The passage earns its place in the shared session instructions.",
+        "delivery": "not_observed",
+        "evidence": [
+          {
+            "path": "AGENTS.md",
+            "starting_at": "10. Minimize the work needed to learn"
+          }
+        ],
+        "evidence_sha256": [
+          "b4a63b4b0339f463a00f15c22e7335b7e9f4dab01072f9343a5de409f81a6ac6"
+        ],
+        "entry_sha256": "af1b28d205cac1556ca6fe5b87c157d46c9d046f2f6cb507fc8c5a1082b29f8e",
+        "loads_sha256": "46f6d1b671d3df14bd097b41f5481470a596ae50826e4a90657dc2874cc21e25"
+      }
+    },
+    "AGENTS.md@Choose a design that passes the tests,": {
+      "sha256": "ec23db3edcfaea796c4cf14256745f820ea488e39fc846518631843a470671dd",
+      "assessment": {
+        "assessed_at": "2026-12-05T07:00:48Z",
+        "assessment": "The project working agreement gives the agent an actionable instruction for earned abstractions. The passage earns its place in the shared session instructions.",
+        "delivery": "not_observed",
+        "evidence": [
+          {
+            "path": "AGENTS.md",
+            "starting_at": "Choose a design that passes the tests,"
+          }
+        ],
+        "evidence_sha256": [
+          "ec23db3edcfaea796c4cf14256745f820ea488e39fc846518631843a470671dd"
+        ],
+        "entry_sha256": "5e9216b132bf645e8295373f498d8d371f83e5a32180795568bf16cf89abdd6b",
+        "loads_sha256": "46f6d1b671d3df14bd097b41f5481470a596ae50826e4a90657dc2874cc21e25"
+      }
+    }
+  },
+  "findings": [],
+  "judged_against": "4bdd4f09e2304b24dfab7e156c851ae06405e0cb089d5adf6ae73049e5777fe9"
+}

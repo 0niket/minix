@@ -1,0 +1,51 @@
+{
+  "format": 1,
+  "format_first_release": "0.0.4",
+  "principle_id": "engineering-continuous-design",
+  "status": "completed",
+  "map_version": "ad89d8823f51e4bb19aac65b7e7fd3ab7850fa39b4ed91a83fd4545a4c3f2abd",
+  "base_commit": "61f0383683162a8dc7080106aef50cfb100947a7",
+  "audited_at": "2026-12-05T07:00:42Z",
+  "members": {
+    "AGENTS.md@Keep behavior working through each design transition": {
+      "sha256": "ba9cdf6317cf79fad7b8bb4893bbd704339cc46ead2b9243b584d505bf9d0c67",
+      "assessment": {
+        "assessed_at": "2026-12-05T07:00:42Z",
+        "assessment": "The project working agreement gives the agent an actionable instruction for continuous design. The passage earns its place in the shared session instructions.",
+        "delivery": "not_observed",
+        "evidence": [
+          {
+            "path": "AGENTS.md",
+            "starting_at": "Keep behavior working through each design transition"
+          }
+        ],
+        "evidence_sha256": [
+          "ba9cdf6317cf79fad7b8bb4893bbd704339cc46ead2b9243b584d505bf9d0c67"
+        ],
+        "entry_sha256": "fff252aab3486614e6472b92b27a0cc14a06fbe86d1098f9ab9361000b74faa7",
+        "loads_sha256": "46f6d1b671d3df14bd097b41f5481470a596ae50826e4a90657dc2874cc21e25"
+      }
+    },
+    "AGENTS.md@Own the engineering through build, run, debug,": {
+      "sha256": "b4b4cf4b7c76d4b377a30e97ac30defe5f8606fc28da6e7787fb9e17d7933dc7",
+      "assessment": {
+        "assessed_at": "2026-12-05T07:00:42Z",
+        "assessment": "The project working agreement gives the agent an actionable instruction for continuous design. The passage earns its place in the shared session instructions.",
+        "delivery": "not_observed",
+        "evidence": [
+          {
+            "path": "AGENTS.md",
+            "starting_at": "Own the engineering through build, run, debug,"
+          }
+        ],
+        "evidence_sha256": [
+          "b4b4cf4b7c76d4b377a30e97ac30defe5f8606fc28da6e7787fb9e17d7933dc7"
+        ],
+        "entry_sha256": "309f74c47df873dc6ff894f3e2fb392405cf948e80bf901ab95e383f32ed8e11",
+        "loads_sha256": "46f6d1b671d3df14bd097b41f5481470a596ae50826e4a90657dc2874cc21e25"
+      }
+    }
+  },
+  "findings": [],
+  "judged_against": "d102d2ea18f93812fb3f316b5687afd1c128b421c77275ab9dfd2cb6545582bb"
+}

@@ -1,0 +1,51 @@
+{
+  "format": 1,
+  "format_first_release": "0.0.4",
+  "principle_id": "engineering-vocabulary",
+  "status": "completed",
+  "map_version": "a4bc60c3f1e3feff17a377232d956c426c74c67fbb594d275c14047eefd6b093",
+  "base_commit": "61f0383683162a8dc7080106aef50cfb100947a7",
+  "audited_at": "2026-12-05T07:01:30Z",
+  "members": {
+    "AGENTS.md@Use the current section’s vocabulary in examples,": {
+      "sha256": "ad7757ed9c14200b2496f8e96560e58f3227536580465072fe6b6501254530f0",
+      "assessment": {
+        "assessed_at": "2026-12-05T07:01:30Z",
+        "assessment": "The project working agreement gives the agent an actionable instruction for vocabulary. The passage earns its place in the shared session instructions.",
+        "delivery": "not_observed",
+        "evidence": [
+          {
+            "path": "AGENTS.md",
+            "starting_at": "Use the current section’s vocabulary in examples,"
+          }
+        ],
+        "evidence_sha256": [
+          "ad7757ed9c14200b2496f8e96560e58f3227536580465072fe6b6501254530f0"
+        ],
+        "entry_sha256": "7cb6f88016e8fa92c2aae8b17f37cea1c4c383a9af64d942df95e449242098a1",
+        "loads_sha256": "46f6d1b671d3df14bd097b41f5481470a596ae50826e4a90657dc2874cc21e25"
+      }
+    },
+    "README.md@For example, Chapter 2 introduces IPC in": {
+      "sha256": "4d96fbeced054159e06ed5f1d4cec2121cd61fdbc368268d955f000315965289",
+      "assessment": {
+        "assessed_at": "2026-12-05T07:01:30Z",
+        "assessment": "The project contract gives the pair an on-demand reference for vocabulary. The passage is consulted alongside the story.",
+        "delivery": "not_observed",
+        "evidence": [
+          {
+            "path": "README.md",
+            "starting_at": "For example, Chapter 2 introduces IPC in"
+          }
+        ],
+        "evidence_sha256": [
+          "4d96fbeced054159e06ed5f1d4cec2121cd61fdbc368268d955f000315965289"
+        ],
+        "entry_sha256": "496fd7d8104fcc6c0b4fa1fafb02a225c633eacb5fbf01c9d171546a0d667e97",
+        "loads_sha256": "46f6d1b671d3df14bd097b41f5481470a596ae50826e4a90657dc2874cc21e25"
+      }
+    }
+  },
+  "findings": [],
+  "judged_against": "f908ab2184c34971eed90e681014e0fd692c48e5f483e54c91873e700395c68a"
+}

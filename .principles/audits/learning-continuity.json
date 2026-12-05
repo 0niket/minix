@@ -1,0 +1,70 @@
+{
+  "format": 1,
+  "format_first_release": "0.0.4",
+  "principle_id": "learning-continuity",
+  "status": "completed",
+  "map_version": "e7ba33452efc65189c28f80d43b7d1da48ce8e82d83d7f36a3e1d855648d8c28",
+  "base_commit": "61f0383683162a8dc7080106aef50cfb100947a7",
+  "audited_at": "2026-12-05T07:01:33Z",
+  "members": {
+    "AGENTS.md@Use retrieval across sessions. Ask a short": {
+      "sha256": "5b2aea0634a12316cb2b6630cc9f3efa75a47c9553e21e1519475e64775b065c",
+      "assessment": {
+        "assessed_at": "2026-12-05T07:01:33Z",
+        "assessment": "The project working agreement gives the agent an actionable instruction for continuity. The passage earns its place in the shared session instructions.",
+        "delivery": "not_observed",
+        "evidence": [
+          {
+            "path": "AGENTS.md",
+            "starting_at": "Use retrieval across sessions. Ask a short"
+          }
+        ],
+        "evidence_sha256": [
+          "5b2aea0634a12316cb2b6630cc9f3efa75a47c9553e21e1519475e64775b065c"
+        ],
+        "entry_sha256": "cd39a023f21e2906d6551ec26fe44f4d1fdd5e2d3bac3eb70971c64fdbd43db5",
+        "loads_sha256": "46f6d1b671d3df14bd097b41f5481470a596ae50826e4a90657dc2874cc21e25"
+      }
+    },
+    "CLAUDE.md@Follow the book in printed section order.": {
+      "sha256": "5335a1ae0970b232235ba172d32780743aa4ddd20c9ed2667b79d9963d8be39e",
+      "assessment": {
+        "assessed_at": "2026-12-05T07:01:33Z",
+        "assessment": "The short session summary reinforces continuity. The passage earns its place in the shared session instructions.",
+        "delivery": "not_observed",
+        "evidence": [
+          {
+            "path": "CLAUDE.md",
+            "starting_at": "Follow the book in printed section order."
+          }
+        ],
+        "evidence_sha256": [
+          "5335a1ae0970b232235ba172d32780743aa4ddd20c9ed2667b79d9963d8be39e"
+        ],
+        "entry_sha256": "012e224cf2336ed2d6925301eb93a445d4f359f003246bb4656c6fd377c536d6",
+        "loads_sha256": "99d9583b47e7a048e2a0cd1b087904ee43e55dadf0683169c318e280d969be57"
+      }
+    },
+    "README.md@We close with one changed condition to": {
+      "sha256": "bba1b582f9fbf8d61c50a47438c5ec011a981b076157910e8ef9702529d45377",
+      "assessment": {
+        "assessed_at": "2026-12-05T07:01:33Z",
+        "assessment": "The project contract gives the pair an on-demand reference for continuity. The passage is consulted alongside the story.",
+        "delivery": "not_observed",
+        "evidence": [
+          {
+            "path": "README.md",
+            "starting_at": "We close with one changed condition to"
+          }
+        ],
+        "evidence_sha256": [
+          "bba1b582f9fbf8d61c50a47438c5ec011a981b076157910e8ef9702529d45377"
+        ],
+        "entry_sha256": "d96070a76754547b3de2d916defc22a9c7893d86250d69f5834c2c404679048a",
+        "loads_sha256": "46f6d1b671d3df14bd097b41f5481470a596ae50826e4a90657dc2874cc21e25"
+      }
+    }
+  },
+  "findings": [],
+  "judged_against": "66334594aa87c59ca47d87daeca0f9ccc6a79f64b07b1f73645e623de251068f"
+}

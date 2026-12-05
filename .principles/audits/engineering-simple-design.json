@@ -1,0 +1,32 @@
+{
+  "format": 1,
+  "format_first_release": "0.0.4",
+  "principle_id": "engineering-simple-design",
+  "status": "completed",
+  "map_version": "b0e54817a342c4b904a82af30e23af30d61f9c4f629425892a2d064bd57e0f1f",
+  "base_commit": "61f0383683162a8dc7080106aef50cfb100947a7",
+  "audited_at": "2026-12-05T07:01:19Z",
+  "members": {
+    "AGENTS.md@Choose a design that passes the tests,": {
+      "sha256": "ec23db3edcfaea796c4cf14256745f820ea488e39fc846518631843a470671dd",
+      "assessment": {
+        "assessed_at": "2026-12-05T07:01:19Z",
+        "assessment": "The project working agreement gives the agent an actionable instruction for simple design. The passage earns its place in the shared session instructions.",
+        "delivery": "not_observed",
+        "evidence": [
+          {
+            "path": "AGENTS.md",
+            "starting_at": "Choose a design that passes the tests,"
+          }
+        ],
+        "evidence_sha256": [
+          "ec23db3edcfaea796c4cf14256745f820ea488e39fc846518631843a470671dd"
+        ],
+        "entry_sha256": "5e9216b132bf645e8295373f498d8d371f83e5a32180795568bf16cf89abdd6b",
+        "loads_sha256": "46f6d1b671d3df14bd097b41f5481470a596ae50826e4a90657dc2874cc21e25"
+      }
+    }
+  },
+  "findings": [],
+  "judged_against": "83b6ca43e1da161199eb5a4bf81c1eb6d3340c267104d61445c0ec8412e7672b"
+}

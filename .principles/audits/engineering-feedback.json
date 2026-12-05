@@ -1,0 +1,51 @@
+{
+  "format": 1,
+  "format_first_release": "0.0.4",
+  "principle_id": "engineering-feedback",
+  "status": "completed",
+  "map_version": "dc006e2154e4e2e2d83388ecc557b672b2da15ee84406225bfec37ebc606f274",
+  "base_commit": "61f0383683162a8dc7080106aef50cfb100947a7",
+  "audited_at": "2026-12-05T07:00:53Z",
+  "members": {
+    "AGENTS.md@**Five values.** Practice communication, simplicity, feedback, courage,": {
+      "sha256": "8b24e14e1b3b6bbfb2c68b9a8929b3f5b65d9719db483122926e8c474c967b64",
+      "assessment": {
+        "assessed_at": "2026-12-05T07:00:53Z",
+        "assessment": "The project working agreement gives the agent an actionable instruction for feedback. The passage earns its place in the shared session instructions.",
+        "delivery": "not_observed",
+        "evidence": [
+          {
+            "path": "AGENTS.md",
+            "starting_at": "**Five values.** Practice communication, simplicity, feedback, courage,"
+          }
+        ],
+        "evidence_sha256": [
+          "8b24e14e1b3b6bbfb2c68b9a8929b3f5b65d9719db483122926e8c474c967b64"
+        ],
+        "entry_sha256": "29b422c3bb651de460a21928213e05652a7d519fb00d7f1475db5b30e4b8f6a7",
+        "loads_sha256": "46f6d1b671d3df14bd097b41f5481470a596ae50826e4a90657dc2874cc21e25"
+      }
+    },
+    "AGENTS.md@| Self-similarity, improvement, reflection | Apply the": {
+      "sha256": "8e8f1e6139fbdabcfdce34c39cf25625906d129ef1c0fd12c2cf49015a4b82d2",
+      "assessment": {
+        "assessed_at": "2026-12-05T07:00:53Z",
+        "assessment": "The project working agreement gives the agent an actionable instruction for feedback. The passage earns its place in the shared session instructions.",
+        "delivery": "not_observed",
+        "evidence": [
+          {
+            "path": "AGENTS.md",
+            "starting_at": "| Self-similarity, improvement, reflection | Apply the"
+          }
+        ],
+        "evidence_sha256": [
+          "8e8f1e6139fbdabcfdce34c39cf25625906d129ef1c0fd12c2cf49015a4b82d2"
+        ],
+        "entry_sha256": "f0c6260ce606151ef5636a0e15b92a49f38b41e59afae5c5aad1eda40ba6d993",
+        "loads_sha256": "46f6d1b671d3df14bd097b41f5481470a596ae50826e4a90657dc2874cc21e25"
+      }
+    }
+  },
+  "findings": [],
+  "judged_against": "6f20d5295ca8c8ee53029349eb94e2a8694607f7738e883194ca49d07b6342ad"
+}

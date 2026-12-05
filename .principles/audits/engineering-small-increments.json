@@ -1,0 +1,51 @@
+{
+  "format": 1,
+  "format_first_release": "0.0.4",
+  "principle_id": "engineering-small-increments",
+  "status": "completed",
+  "map_version": "6ea17e5d4cc61395c0a387f7911d7444a5cdb78746649654c9f4e368b0643b75",
+  "base_commit": "61f0383683162a8dc7080106aef50cfb100947a7",
+  "audited_at": "2026-12-05T07:01:22Z",
+  "members": {
+    "AGENTS.md@3. Release small working increments frequently.": {
+      "sha256": "39b3b3cb4ee5e55bff641f2bb04235d606e224d88a14ee19618dffbf22cf4a00",
+      "assessment": {
+        "assessed_at": "2026-12-05T07:01:22Z",
+        "assessment": "The project working agreement gives the agent an actionable instruction for small increments. The passage earns its place in the shared session instructions.",
+        "delivery": "not_observed",
+        "evidence": [
+          {
+            "path": "AGENTS.md",
+            "starting_at": "3. Release small working increments frequently."
+          }
+        ],
+        "evidence_sha256": [
+          "39b3b3cb4ee5e55bff641f2bb04235d606e224d88a14ee19618dffbf22cf4a00"
+        ],
+        "entry_sha256": "351ada6a20273b2a1a475f47fe78df96612e81dd42a65557a7842fbaa6b74e3b",
+        "loads_sha256": "46f6d1b671d3df14bd097b41f5481470a596ae50826e4a90657dc2874cc21e25"
+      }
+    },
+    "AGENTS.md@| Flow, baby steps | Keep one": {
+      "sha256": "15bcb49074b24b2e8b9c6f447444ff8c20fad57c373530a9b20987021e568f16",
+      "assessment": {
+        "assessed_at": "2026-12-05T07:01:22Z",
+        "assessment": "The project working agreement gives the agent an actionable instruction for small increments. The passage earns its place in the shared session instructions.",
+        "delivery": "not_observed",
+        "evidence": [
+          {
+            "path": "AGENTS.md",
+            "starting_at": "| Flow, baby steps | Keep one"
+          }
+        ],
+        "evidence_sha256": [
+          "15bcb49074b24b2e8b9c6f447444ff8c20fad57c373530a9b20987021e568f16"
+        ],
+        "entry_sha256": "44fc0aaa2d3aaa218864350ebe66d774bcd30cf6a05a73aa33cfa074b911dea5",
+        "loads_sha256": "46f6d1b671d3df14bd097b41f5481470a596ae50826e4a90657dc2874cc21e25"
+      }
+    }
+  },
+  "findings": [],
+  "judged_against": "83603326668dc1d1bc2a7a070a003d844a0f8caf74609e4cafbda96eee8eea4c"
+}

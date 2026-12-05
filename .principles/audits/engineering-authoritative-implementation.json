@@ -1,0 +1,68 @@
+{
+  "format": 6,
+  "format_first_release": "0.1.7",
+  "principle_id": "engineering-authoritative-implementation",
+  "status": "completed",
+  "map_version": "7a895842e2b7504b0ce1c6f6e17e43b8f4b021452b0a308d9ebb2432d3064561",
+  "base_commit": "61f0383683162a8dc7080106aef50cfb100947a7",
+  "audited_at": "2026-12-05T07:00:36Z",
+  "members": {
+    "AGENTS.md@| Shared code, code and tests, single": {
+      "sha256": "c1893d3af30bba0d1eb396b9501d5924c9c7e63a1d6af2aa21debff6a2cc198a",
+      "assessment": {
+        "assessed_at": "2026-12-05T07:00:36Z",
+        "assessment": "The project working agreement gives the agent an actionable instruction for authoritative implementation. The passage earns its place in the shared session instructions.",
+        "delivery": "not_observed",
+        "evidence": [
+          {
+            "path": "AGENTS.md",
+            "starting_at": "| Shared code, code and tests, single"
+          }
+        ],
+        "evidence_sha256": [
+          "c1893d3af30bba0d1eb396b9501d5924c9c7e63a1d6af2aa21debff6a2cc198a"
+        ],
+        "entry_sha256": "5e59fe11bb8c2bf2922622d47f2e452827d5f0ae6512cd8fe3953a52b16dae91",
+        "loads_sha256": "46f6d1b671d3df14bd097b41f5481470a596ae50826e4a90657dc2874cc21e25"
+      }
+    },
+    "README.md@For the receive story, a host test": {
+      "sha256": "a9c099667f834d2512b3ffc25339fae5167f02de1ee2cf05381f3671b479ecbc",
+      "assessment": {
+        "assessed_at": "2026-12-05T07:00:36Z",
+        "assessment": "The project contract gives the pair an on-demand reference for authoritative implementation. The passage is consulted alongside the story.",
+        "delivery": "not_observed",
+        "evidence": [
+          {
+            "path": "README.md",
+            "starting_at": "For the receive story, a host test"
+          }
+        ],
+        "evidence_sha256": [
+          "a9c099667f834d2512b3ffc25339fae5167f02de1ee2cf05381f3671b479ecbc"
+        ],
+        "entry_sha256": "8b4c09ea9a32e51a93431f855d98ac44a81d3fc035154fc3289f0563e2d8b30e",
+        "loads_sha256": "46f6d1b671d3df14bd097b41f5481470a596ae50826e4a90657dc2874cc21e25"
+      }
+    }
+  },
+  "findings": [
+    {
+      "id": "F1",
+      "member_ids": [
+        "README.md@For the receive story, a host test"
+      ],
+      "problem": "The planned behavior has no executable check in the current repository.",
+      "evidence": [
+        {
+          "path": "README.md",
+          "starting_at": "For the receive story, a host test"
+        }
+      ],
+      "action": "deferred",
+      "reason": "The project is at the design stage. Verify this property when the relevant harness path exists.",
+      "check_to_add": "Verify that a host test calls the same decision implementation linked into the kernel."
+    }
+  ],
+  "judged_against": "aa95c87e8708f1962cf07dd613a90bc92b705086656e7c2dbaddd1189af18521"
+}

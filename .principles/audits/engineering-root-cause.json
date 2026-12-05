@@ -1,0 +1,51 @@
+{
+  "format": 1,
+  "format_first_release": "0.0.4",
+  "principle_id": "engineering-root-cause",
+  "status": "completed",
+  "map_version": "315ee8dd1ec3d819573a7389f32a90205972ff4d8ec1f62221f142eb7eca7b90",
+  "base_commit": "61f0383683162a8dc7080106aef50cfb100947a7",
+  "audited_at": "2026-12-05T07:01:13Z",
+  "members": {
+    "AGENTS.md@Derive expected results from the contract. Inspect": {
+      "sha256": "a43dbc5b9e75eb3882a52bf63eabe21222d01dc53608a530f7f7ad199c43a99f",
+      "assessment": {
+        "assessed_at": "2026-12-05T07:01:13Z",
+        "assessment": "The project working agreement gives the agent an actionable instruction for root cause. The passage earns its place in the shared session instructions.",
+        "delivery": "not_observed",
+        "evidence": [
+          {
+            "path": "AGENTS.md",
+            "starting_at": "Derive expected results from the contract. Inspect"
+          }
+        ],
+        "evidence_sha256": [
+          "a43dbc5b9e75eb3882a52bf63eabe21222d01dc53608a530f7f7ad199c43a99f"
+        ],
+        "entry_sha256": "2ab35fa877354e6665793a3c5f7d7605488d90a6dc0321f31ad14f663b7e84a4",
+        "loads_sha256": "46f6d1b671d3df14bd097b41f5481470a596ae50826e4a90657dc2874cc21e25"
+      }
+    },
+    "AGENTS.md@| Root-cause analysis | Reproduce defects and": {
+      "sha256": "34e24a80f3c384f0ac4fdd7088015764937cbc3563043c9a6ca3cce460907a42",
+      "assessment": {
+        "assessed_at": "2026-12-05T07:01:13Z",
+        "assessment": "The project working agreement gives the agent an actionable instruction for root cause. The passage earns its place in the shared session instructions.",
+        "delivery": "not_observed",
+        "evidence": [
+          {
+            "path": "AGENTS.md",
+            "starting_at": "| Root-cause analysis | Reproduce defects and"
+          }
+        ],
+        "evidence_sha256": [
+          "34e24a80f3c384f0ac4fdd7088015764937cbc3563043c9a6ca3cce460907a42"
+        ],
+        "entry_sha256": "5cfca363d53d75db1de277ef9f4a71df1f70c1eb371b4a6ff26fa57bfd91f187",
+        "loads_sha256": "46f6d1b671d3df14bd097b41f5481470a596ae50826e4a90657dc2874cc21e25"
+      }
+    }
+  },
+  "findings": [],
+  "judged_against": "50c9d4030ed7e25627799083f3aeff6b23610f42812964c0b45324931a51e09c"
+}

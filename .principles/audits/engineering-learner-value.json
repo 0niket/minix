@@ -1,0 +1,51 @@
+{
+  "format": 1,
+  "format_first_release": "0.0.4",
+  "principle_id": "engineering-learner-value",
+  "status": "completed",
+  "map_version": "3acc56c28ddad3852efbc93bda047ac3dcd8c7076f76aeab52309f03d4eadec7",
+  "base_commit": "61f0383683162a8dc7080106aef50cfb100947a7",
+  "audited_at": "2026-12-05T07:01:04Z",
+  "members": {
+    "AGENTS.md@Once the concept has been taught, take": {
+      "sha256": "3e1ec55640ae87b7049692e686aa9b9da54a502b0ff26f02cd5b5fc3a91fb853",
+      "assessment": {
+        "assessed_at": "2026-12-05T07:01:04Z",
+        "assessment": "The project working agreement gives the agent an actionable instruction for learner value. The passage earns its place in the shared session instructions.",
+        "delivery": "not_observed",
+        "evidence": [
+          {
+            "path": "AGENTS.md",
+            "starting_at": "Once the concept has been taught, take"
+          }
+        ],
+        "evidence_sha256": [
+          "3e1ec55640ae87b7049692e686aa9b9da54a502b0ff26f02cd5b5fc3a91fb853"
+        ],
+        "entry_sha256": "39c19ee644a819b8fc02e692572bf58cb4c860a512c5656f4db1ac8fad56a74e",
+        "loads_sha256": "46f6d1b671d3df14bd097b41f5481470a596ae50826e4a90657dc2874cc21e25"
+      }
+    },
+    "AGENTS.md@| Real customer involvement, negotiated scope contract": {
+      "sha256": "0659e282dff530f87781433ca22e773ccfd64b55a577ebf8ad1ac70765c8a5fc",
+      "assessment": {
+        "assessed_at": "2026-12-05T07:01:04Z",
+        "assessment": "The project working agreement gives the agent an actionable instruction for learner value. The passage earns its place in the shared session instructions.",
+        "delivery": "not_observed",
+        "evidence": [
+          {
+            "path": "AGENTS.md",
+            "starting_at": "| Real customer involvement, negotiated scope contract"
+          }
+        ],
+        "evidence_sha256": [
+          "0659e282dff530f87781433ca22e773ccfd64b55a577ebf8ad1ac70765c8a5fc"
+        ],
+        "entry_sha256": "de4b211a0f4a2c29976dc9ed51b316d81d06b5a021631c06f367c5f2782b9dfa",
+        "loads_sha256": "46f6d1b671d3df14bd097b41f5481470a596ae50826e4a90657dc2874cc21e25"
+      }
+    }
+  },
+  "findings": [],
+  "judged_against": "b32ba47507cc1cca7deacc49fba64b8a7e7f0d09b04f3e7b6de0aeeb11cfeb63"
+}

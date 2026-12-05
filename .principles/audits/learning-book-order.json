@@ -1,0 +1,70 @@
+{
+  "format": 1,
+  "format_first_release": "0.0.4",
+  "principle_id": "learning-book-order",
+  "status": "completed",
+  "map_version": "053bed171c8f0e36cec3b26b2892fb0d229fd06b2cad05743581acdd82779abd",
+  "base_commit": "61f0383683162a8dc7080106aef50cfb100947a7",
+  "audited_at": "2026-12-05T07:01:32Z",
+  "members": {
+    "AGENTS.md@Follow *Operating Systems": {
+      "sha256": "3e56922217987336aaedfe1da3a3dfcba919ec60f011bfc1703d86bb9df5f5cd",
+      "assessment": {
+        "assessed_at": "2026-12-05T07:01:32Z",
+        "assessment": "The project working agreement gives the agent an actionable instruction for book order. The passage earns its place in the shared session instructions.",
+        "delivery": "not_observed",
+        "evidence": [
+          {
+            "path": "AGENTS.md",
+            "starting_at": "Follow *Operating Systems"
+          }
+        ],
+        "evidence_sha256": [
+          "3e56922217987336aaedfe1da3a3dfcba919ec60f011bfc1703d86bb9df5f5cd"
+        ],
+        "entry_sha256": "c60d18e305da86ef142803731612c5e0cd3432a43698e98f1f59b927127a206e",
+        "loads_sha256": "46f6d1b671d3df14bd097b41f5481470a596ae50826e4a90657dc2874cc21e25"
+      }
+    },
+    "CLAUDE.md@Follow the book in printed section order.": {
+      "sha256": "5335a1ae0970b232235ba172d32780743aa4ddd20c9ed2667b79d9963d8be39e",
+      "assessment": {
+        "assessed_at": "2026-12-05T07:01:32Z",
+        "assessment": "The short session summary reinforces book order. The passage earns its place in the shared session instructions.",
+        "delivery": "not_observed",
+        "evidence": [
+          {
+            "path": "CLAUDE.md",
+            "starting_at": "Follow the book in printed section order."
+          }
+        ],
+        "evidence_sha256": [
+          "5335a1ae0970b232235ba172d32780743aa4ddd20c9ed2667b79d9963d8be39e"
+        ],
+        "entry_sha256": "012e224cf2336ed2d6925301eb93a445d4f359f003246bb4656c6fd377c536d6",
+        "loads_sha256": "99d9583b47e7a048e2a0cd1b087904ee43e55dadf0683169c318e280d969be57"
+      }
+    },
+    "README.md@The third edition sets the sequence for": {
+      "sha256": "bcc928139aa993371436ad571af7de96e62cae374ec4df9793c73569ae0ccf53",
+      "assessment": {
+        "assessed_at": "2026-12-05T07:01:32Z",
+        "assessment": "The project contract gives the pair an on-demand reference for book order. The passage is consulted alongside the story.",
+        "delivery": "not_observed",
+        "evidence": [
+          {
+            "path": "README.md",
+            "starting_at": "The third edition sets the sequence for"
+          }
+        ],
+        "evidence_sha256": [
+          "bcc928139aa993371436ad571af7de96e62cae374ec4df9793c73569ae0ccf53"
+        ],
+        "entry_sha256": "34f97c04276f51a1419069da73907fbc838129c5fc0a785bd632ca0cec2e0188",
+        "loads_sha256": "46f6d1b671d3df14bd097b41f5481470a596ae50826e4a90657dc2874cc21e25"
+      }
+    }
+  },
+  "findings": [],
+  "judged_against": "18d44d85e9661a690648b332e52203a146db3e53948b6df64e0cb18cf66011a3"
+}

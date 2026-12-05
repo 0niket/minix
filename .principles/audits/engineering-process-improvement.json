@@ -1,0 +1,51 @@
+{
+  "format": 1,
+  "format_first_release": "0.0.4",
+  "principle_id": "engineering-process-improvement",
+  "status": "completed",
+  "map_version": "6a95689a7d5ff552cfe34c02dba1334d263cb1b3fd04a8e62178afab47f0b5d0",
+  "base_commit": "61f0383683162a8dc7080106aef50cfb100947a7",
+  "audited_at": "2026-12-05T07:01:07Z",
+  "members": {
+    "AGENTS.md@12. Reflect regularly and act on a": {
+      "sha256": "2a6e8738438de73395801d5b821e917b04f488d74b7f694debed1298d7088810",
+      "assessment": {
+        "assessed_at": "2026-12-05T07:01:07Z",
+        "assessment": "The project working agreement gives the agent an actionable instruction for process improvement. The passage earns its place in the shared session instructions.",
+        "delivery": "not_observed",
+        "evidence": [
+          {
+            "path": "AGENTS.md",
+            "starting_at": "12. Reflect regularly and act on a"
+          }
+        ],
+        "evidence_sha256": [
+          "2a6e8738438de73395801d5b821e917b04f488d74b7f694debed1298d7088810"
+        ],
+        "entry_sha256": "b89a389d169641772c63d2dd7c409ef369f27f9b0283f5354019e1d5ff9183c1",
+        "loads_sha256": "46f6d1b671d3df14bd097b41f5481470a596ae50826e4a90657dc2874cc21e25"
+      }
+    },
+    "AGENTS.md@| Economics, mutual benefit, opportunity | Choose": {
+      "sha256": "6a274c0f2992150de57651232c0714ebff690865270e3bc51f334ee70aab1d74",
+      "assessment": {
+        "assessed_at": "2026-12-05T07:01:07Z",
+        "assessment": "The project working agreement gives the agent an actionable instruction for process improvement. The passage earns its place in the shared session instructions.",
+        "delivery": "not_observed",
+        "evidence": [
+          {
+            "path": "AGENTS.md",
+            "starting_at": "| Economics, mutual benefit, opportunity | Choose"
+          }
+        ],
+        "evidence_sha256": [
+          "6a274c0f2992150de57651232c0714ebff690865270e3bc51f334ee70aab1d74"
+        ],
+        "entry_sha256": "a4709b12e63787fad107210f81b6ddbfd352c62999db301112c184a41417b603",
+        "loads_sha256": "46f6d1b671d3df14bd097b41f5481470a596ae50826e4a90657dc2874cc21e25"
+      }
+    }
+  },
+  "findings": [],
+  "judged_against": "e5e3ab3904172088aa372f91e5b2c22b0d57c57aae2ee56d418542557fa5514e"
+}

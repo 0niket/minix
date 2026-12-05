@@ -1,0 +1,51 @@
+{
+  "format": 1,
+  "format_first_release": "0.0.4",
+  "principle_id": "engineering-small-experiments",
+  "status": "completed",
+  "map_version": "cece98ac49d7e67df4c79c4ae237f0c92af9d5a3c8ec83885c0e5dd969dbac81",
+  "base_commit": "61f0383683162a8dc7080106aef50cfb100947a7",
+  "audited_at": "2026-12-05T07:01:21Z",
+  "members": {
+    "AGENTS.md@Resolve disputed assumptions with small experiments. Keep": {
+      "sha256": "6043d913b9b7fd010aeeb8466e84500127f8faccd792112f5a33245fc84696b7",
+      "assessment": {
+        "assessed_at": "2026-12-05T07:01:21Z",
+        "assessment": "The project working agreement gives the agent an actionable instruction for small experiments. The passage earns its place in the shared session instructions.",
+        "delivery": "not_observed",
+        "evidence": [
+          {
+            "path": "AGENTS.md",
+            "starting_at": "Resolve disputed assumptions with small experiments. Keep"
+          }
+        ],
+        "evidence_sha256": [
+          "6043d913b9b7fd010aeeb8466e84500127f8faccd792112f5a33245fc84696b7"
+        ],
+        "entry_sha256": "c399b45d673416a3075f2305e0191126d9e4d5e520415ab9fad82830dff936b2",
+        "loads_sha256": "46f6d1b671d3df14bd097b41f5481470a596ae50826e4a90657dc2874cc21e25"
+      }
+    },
+    "AGENTS.md@| Failure, redundancy, quality | Learn from": {
+      "sha256": "7ff963232c1dea709fca594b81c1880b86be973e914e4f0e3046c344df5af21d",
+      "assessment": {
+        "assessed_at": "2026-12-05T07:01:21Z",
+        "assessment": "The project working agreement gives the agent an actionable instruction for small experiments. The passage earns its place in the shared session instructions.",
+        "delivery": "not_observed",
+        "evidence": [
+          {
+            "path": "AGENTS.md",
+            "starting_at": "| Failure, redundancy, quality | Learn from"
+          }
+        ],
+        "evidence_sha256": [
+          "7ff963232c1dea709fca594b81c1880b86be973e914e4f0e3046c344df5af21d"
+        ],
+        "entry_sha256": "c2b00cf93668de768d13dc9e24776fc677fb9461fd93908b6b0bf8a44f1d2514",
+        "loads_sha256": "46f6d1b671d3df14bd097b41f5481470a596ae50826e4a90657dc2874cc21e25"
+      }
+    }
+  },
+  "findings": [],
+  "judged_against": "70762b8dd34d516a132b38833ac81953452570c90d2d62ae27261a2e9d34226a"
+}

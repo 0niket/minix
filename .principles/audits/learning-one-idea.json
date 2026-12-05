@@ -1,0 +1,70 @@
+{
+  "format": 1,
+  "format_first_release": "0.0.4",
+  "principle_id": "learning-one-idea",
+  "status": "completed",
+  "map_version": "f7a4ade1a545a8d59ce94c519ec53a39a97ba0fe0cf7279a0fb4d34fd0ec3ea8",
+  "base_commit": "61f0383683162a8dc7080106aef50cfb100947a7",
+  "audited_at": "2026-12-05T07:01:38Z",
+  "members": {
+    "AGENTS.md@Teach one idea per exchange. Give the": {
+      "sha256": "22cef2df51f11f06c2771ba1b5206172a89f5ba0547a6447d6a79255ecd74802",
+      "assessment": {
+        "assessed_at": "2026-12-05T07:01:38Z",
+        "assessment": "The project working agreement gives the agent an actionable instruction for one idea. The passage earns its place in the shared session instructions.",
+        "delivery": "not_observed",
+        "evidence": [
+          {
+            "path": "AGENTS.md",
+            "starting_at": "Teach one idea per exchange. Give the"
+          }
+        ],
+        "evidence_sha256": [
+          "22cef2df51f11f06c2771ba1b5206172a89f5ba0547a6447d6a79255ecd74802"
+        ],
+        "entry_sha256": "0beb795ee7602d8e3011f01a1d11717f3ee8cb315db6fbc19be257f3a9f56e56",
+        "loads_sha256": "46f6d1b671d3df14bd097b41f5481470a596ae50826e4a90657dc2874cc21e25"
+      }
+    },
+    "CLAUDE.md@Follow the book in printed section order.": {
+      "sha256": "5335a1ae0970b232235ba172d32780743aa4ddd20c9ed2667b79d9963d8be39e",
+      "assessment": {
+        "assessed_at": "2026-12-05T07:01:38Z",
+        "assessment": "The short session summary reinforces one idea. The passage earns its place in the shared session instructions.",
+        "delivery": "not_observed",
+        "evidence": [
+          {
+            "path": "CLAUDE.md",
+            "starting_at": "Follow the book in printed section order."
+          }
+        ],
+        "evidence_sha256": [
+          "5335a1ae0970b232235ba172d32780743aa4ddd20c9ed2667b79d9963d8be39e"
+        ],
+        "entry_sha256": "012e224cf2336ed2d6925301eb93a445d4f359f003246bb4656c6fd377c536d6",
+        "loads_sha256": "99d9583b47e7a048e2a0cd1b087904ee43e55dadf0683169c318e280d969be57"
+      }
+    },
+    "README.md@**Teacher mode.** The AI introduces one idea,": {
+      "sha256": "69a91cb5397c607d1f5a05f620e939c30c0c17a0d5d3a927d8c63f1448b424ed",
+      "assessment": {
+        "assessed_at": "2026-12-05T07:01:38Z",
+        "assessment": "The project contract gives the pair an on-demand reference for one idea. The passage is consulted alongside the story.",
+        "delivery": "not_observed",
+        "evidence": [
+          {
+            "path": "README.md",
+            "starting_at": "**Teacher mode.** The AI introduces one idea,"
+          }
+        ],
+        "evidence_sha256": [
+          "69a91cb5397c607d1f5a05f620e939c30c0c17a0d5d3a927d8c63f1448b424ed"
+        ],
+        "entry_sha256": "e4ca01625bf80bb51a9595214be750999be6218706510dde45c9e5e34915c450",
+        "loads_sha256": "46f6d1b671d3df14bd097b41f5481470a596ae50826e4a90657dc2874cc21e25"
+      }
+    }
+  },
+  "findings": [],
+  "judged_against": "4eed6955322772e74a679067cdad08fa30e41ac77fcc54126e041487e5893171"
+}

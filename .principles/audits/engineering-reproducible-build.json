@@ -1,0 +1,87 @@
+{
+  "format": 6,
+  "format_first_release": "0.1.7",
+  "principle_id": "engineering-reproducible-build",
+  "status": "completed",
+  "map_version": "a5ed6187108daa380e8061c8b097614d143ea86035d01a2e2e97d0abf6d7f9b0",
+  "base_commit": "61f0383683162a8dc7080106aef50cfb100947a7",
+  "audited_at": "2026-12-05T07:01:12Z",
+  "members": {
+    "AGENTS.md@Use the README’s harness contract as it": {
+      "sha256": "14bf6c993ca8753e3e8c77ba52b0f9bf67d8bd95c968a19f9df1ea19d8df9d46",
+      "assessment": {
+        "assessed_at": "2026-12-05T07:01:11Z",
+        "assessment": "The project working agreement gives the agent an actionable instruction for reproducible build. The passage earns its place in the shared session instructions.",
+        "delivery": "not_observed",
+        "evidence": [
+          {
+            "path": "AGENTS.md",
+            "starting_at": "Use the README’s harness contract as it"
+          }
+        ],
+        "evidence_sha256": [
+          "14bf6c993ca8753e3e8c77ba52b0f9bf67d8bd95c968a19f9df1ea19d8df9d46"
+        ],
+        "entry_sha256": "9f59197674cc964a6d901c5e91cfbf7dbc28cf9453c4c3b24385ed69f74dd820",
+        "loads_sha256": "46f6d1b671d3df14bd097b41f5481470a596ae50826e4a90657dc2874cc21e25"
+      }
+    },
+    "README.md@Each small integrated change should run `make": {
+      "sha256": "a4c9dc8b0510265c7162ab0bfdc98c520be6b99d1e023df43b0ddbbeeec00de7",
+      "assessment": {
+        "assessed_at": "2026-12-05T07:01:11Z",
+        "assessment": "The project contract gives the pair an on-demand reference for reproducible build. The passage is consulted alongside the story.",
+        "delivery": "not_observed",
+        "evidence": [
+          {
+            "path": "README.md",
+            "starting_at": "Each small integrated change should run `make"
+          }
+        ],
+        "evidence_sha256": [
+          "a4c9dc8b0510265c7162ab0bfdc98c520be6b99d1e023df43b0ddbbeeec00de7"
+        ],
+        "entry_sha256": "ed00a7938d862c39cd2a257e6c19857fefbe10838e8561efefdcb807b3897267",
+        "loads_sha256": "46f6d1b671d3df14bd097b41f5481470a596ae50826e4a90657dc2874cc21e25"
+      }
+    },
+    "README.md@| `make test-all` | The full regression": {
+      "sha256": "ddee07a326f46b0452eb242e8600a90ac356e55424bdc639b627da4c276f1754",
+      "assessment": {
+        "assessed_at": "2026-12-05T07:01:11Z",
+        "assessment": "The project contract gives the pair an on-demand reference for reproducible build. The passage is consulted alongside the story.",
+        "delivery": "not_observed",
+        "evidence": [
+          {
+            "path": "README.md",
+            "starting_at": "| `make test-all` | The full regression"
+          }
+        ],
+        "evidence_sha256": [
+          "ddee07a326f46b0452eb242e8600a90ac356e55424bdc639b627da4c276f1754"
+        ],
+        "entry_sha256": "34d042e963d36a419980300f2590d3d527d9f49589e6510469ba33e51d9caadc",
+        "loads_sha256": "46f6d1b671d3df14bd097b41f5481470a596ae50826e4a90657dc2874cc21e25"
+      }
+    }
+  },
+  "findings": [
+    {
+      "id": "F1",
+      "member_ids": [
+        "README.md@| `make test-all` | The full regression"
+      ],
+      "problem": "The planned behavior has no executable check in the current repository.",
+      "evidence": [
+        {
+          "path": "README.md",
+          "starting_at": "| `make test-all` | The full regression"
+        }
+      ],
+      "action": "deferred",
+      "reason": "The project is at the design stage. Verify this property when the relevant harness path exists.",
+      "check_to_add": "Run the local and CI entry points from a clean checkout."
+    }
+  ],
+  "judged_against": "73a1df3fc70b66973978379c4775dcff0d6448ec513f561eb67be23905e63267"
+}
