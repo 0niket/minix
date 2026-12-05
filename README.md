@@ -2,6 +2,27 @@
 
 We’re building a small operating system from scratch to understand how a machine boots, runs processes, and lets them communicate. Our guide is Andrew S. Tanenbaum and Albert S. Woodhull’s *Operating Systems: Design and Implementation*, third edition. We’ll follow it chapter by chapter, write our own implementation, and use MINIX 3 as a reference when comparing design decisions.
 
+## Install the Principles plugin
+
+This repository uses Principles to maintain its learning and engineering maps in `.principles/`. Install the plugin once in the agent client you use. It requires Ruby 3.4.2 or later in the 3.4 series. If Ruby is missing, the plugin’s `setup-ruby` skill can help. [Public Principles repository and installation guide](https://github.com/realfastAI/principles#install)
+
+**Codex.** Run these commands in your terminal. Skip the first command if `realfastai` is already listed by `codex plugin marketplace list`.
+
+```sh
+codex plugin marketplace add realfastAI/principles
+codex plugin add principles@realfastai
+```
+
+**Claude Code.** Enter these commands in the Claude Code prompt. Skip the first if your organization already provides the marketplace.
+
+```text
+/plugin marketplace add realfastAI/principles
+/plugin install principles@realfastai
+/reload-plugins
+```
+
+**Verify the installation.** Open a new agent session in this repository and ask it to run `principles --version` and `principles list-principles --lines`. The inventory should include both `learning-` and `engineering-` entries.
+
 ## Reading and implementation order
 
 The third edition sets the sequence for our sessions. We follow the sections within each chapter in their printed order, including the summary and problems where provided.
