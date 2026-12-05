@@ -1,0 +1,20 @@
+{
+  "description": "Give each behavioral rule one owner and let the harness observe its decisions.",
+  "members": [
+    {
+      "path": "AGENTS.md",
+      "starting_at": "Use the current section’s vocabulary in examples,",
+      "role": "States the working practice.",
+      "name": "Use the current section’s vocabulary in examples,",
+      "reason": "The working agreement supplies this guidance at session start. Seeing it only after a file read would show seen_only_as_read."
+    },
+    {
+      "path": "README.md",
+      "starting_at": "IPC decides which send satisfies a receive.",
+      "role": "Specifies the project contract or illustrates the behavior.",
+      "name": "IPC decides which send satisfies a receive.",
+      "reason": "The working agreement refers agents to the README for project goals and harness design. This is on-demand guidance: seen_only_as_read."
+    }
+  ],
+  "format": 5
+}

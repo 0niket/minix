@@ -1,0 +1,20 @@
+{
+  "description": "Refactor while green, evolve designs in working steps and retire superseded paths.",
+  "members": [
+    {
+      "path": "AGENTS.md",
+      "starting_at": "Keep behavior working through each design transition",
+      "role": "States the working practice.",
+      "name": "Keep behavior working through each design transition",
+      "reason": "The working agreement supplies this guidance at session start. Seeing it only after a file read would show seen_only_as_read."
+    },
+    {
+      "path": "AGENTS.md",
+      "starting_at": "Own the engineering through build, run, debug,",
+      "role": "States the working practice.",
+      "name": "Own the engineering through build, run, debug,",
+      "reason": "The working agreement supplies this guidance at session start. Seeing it only after a file read would show seen_only_as_read."
+    }
+  ],
+  "format": 5
+}

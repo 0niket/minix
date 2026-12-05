@@ -1,0 +1,20 @@
+{
+  "description": "List acceptance cases, observe one intended failure, implement, rerun tests and refactor while green.",
+  "members": [
+    {
+      "path": "AGENTS.md",
+      "starting_at": "Own the engineering through build, run, debug,",
+      "role": "States the working practice.",
+      "name": "Own the engineering through build, run, debug,",
+      "reason": "The working agreement supplies this guidance at session start. Seeing it only after a file read would show seen_only_as_read."
+    },
+    {
+      "path": "README.md",
+      "starting_at": "The AI partner builds this fixture alongside",
+      "role": "Specifies the project contract or illustrates the behavior.",
+      "name": "The AI partner builds this fixture alongside",
+      "reason": "The working agreement refers agents to the README for project goals and harness design. This is on-demand guidance: seen_only_as_read."
+    }
+  ],
+  "format": 5
+}

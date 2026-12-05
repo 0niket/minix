@@ -1,0 +1,20 @@
+{
+  "description": "Deliver a thin slice through the actual system path, beginning with one observable boot event.",
+  "members": [
+    {
+      "path": "AGENTS.md",
+      "starting_at": "1. Deliver something useful early and keep",
+      "role": "States the working practice.",
+      "name": "1. Deliver something useful early and keep",
+      "reason": "The working agreement supplies this guidance at session start. Seeing it only after a file read would show seen_only_as_read."
+    },
+    {
+      "path": "README.md",
+      "starting_at": "The AI partner builds this fixture alongside",
+      "role": "Specifies the project contract or illustrates the behavior.",
+      "name": "The AI partner builds this fixture alongside",
+      "reason": "The working agreement refers agents to the README for project goals and harness design. This is on-demand guidance: seen_only_as_read."
+    }
+  ],
+  "format": 5
+}

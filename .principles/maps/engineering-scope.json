@@ -1,0 +1,27 @@
+{
+  "description": "Split uncertain stories, retain correctness and verification, and leave slack.",
+  "members": [
+    {
+      "path": "AGENTS.md",
+      "starting_at": "| Failure, redundancy, quality | Learn from",
+      "role": "States the working practice.",
+      "name": "| Failure, redundancy, quality | Learn from",
+      "reason": "The working agreement supplies this guidance at session start. Seeing it only after a file read would show seen_only_as_read."
+    },
+    {
+      "path": "AGENTS.md",
+      "starting_at": "| Real customer involvement, negotiated scope contract",
+      "role": "States the working practice.",
+      "name": "| Real customer involvement, negotiated scope contract",
+      "reason": "The working agreement supplies this guidance at session start. Seeing it only after a file read would show seen_only_as_read."
+    },
+    {
+      "path": "AGENTS.md",
+      "starting_at": "| Weekly cycle, quarterly cycle, slack |",
+      "role": "States the working practice.",
+      "name": "| Weekly cycle, quarterly cycle, slack |",
+      "reason": "The working agreement supplies this guidance at session start. Seeing it only after a file read would show seen_only_as_read."
+    }
+  ],
+  "format": 5
+}

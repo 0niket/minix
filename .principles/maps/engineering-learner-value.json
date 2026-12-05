@@ -1,0 +1,20 @@
+{
+  "description": "Let the learner set the outcome and use their prediction as an acceptance example.",
+  "members": [
+    {
+      "path": "AGENTS.md",
+      "starting_at": "Once the concept has been taught, take",
+      "role": "States the working practice.",
+      "name": "Once the concept has been taught, take",
+      "reason": "The working agreement supplies this guidance at session start. Seeing it only after a file read would show seen_only_as_read."
+    },
+    {
+      "path": "AGENTS.md",
+      "starting_at": "| Real customer involvement, negotiated scope contract",
+      "role": "States the working practice.",
+      "name": "| Real customer involvement, negotiated scope contract",
+      "reason": "The working agreement supplies this guidance at session start. Seeing it only after a file read would show seen_only_as_read."
+    }
+  ],
+  "format": 5
+}

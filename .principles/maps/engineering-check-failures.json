@@ -1,0 +1,20 @@
+{
+  "description": "Verify that checks detect a silent fixture, invalid image and looping guest at the correct stage.",
+  "members": [
+    {
+      "path": "README.md",
+      "starting_at": "The AI partner builds this fixture alongside",
+      "role": "Specifies the project contract or illustrates the behavior.",
+      "name": "The AI partner builds this fixture alongside",
+      "reason": "The working agreement refers agents to the README for project goals and harness design. This is on-demand guidance: seen_only_as_read."
+    },
+    {
+      "path": "README.md",
+      "starting_at": "With that path working, we exercise two",
+      "role": "Specifies the project contract or illustrates the behavior.",
+      "name": "With that path working, we exercise two",
+      "reason": "The working agreement refers agents to the README for project goals and harness design. This is on-demand guidance: seen_only_as_read."
+    }
+  ],
+  "format": 5
+}

@@ -1,0 +1,13 @@
+{
+  "description": "Find the step limiting delivery, measure it, improve it and measure again.",
+  "members": [
+    {
+      "path": "AGENTS.md",
+      "starting_at": "Find where work waits, measure the bottleneck,",
+      "role": "States the working practice.",
+      "name": "Find where work waits, measure the bottleneck,",
+      "reason": "The working agreement supplies this guidance at session start. Seeing it only after a file read would show seen_only_as_read."
+    }
+  ],
+  "format": 5
+}

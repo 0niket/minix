@@ -1,0 +1,27 @@
+{
+  "description": "Use independent diagnostics, image validation, guest observations and debugger checks where mistakes are costly.",
+  "members": [
+    {
+      "path": "AGENTS.md",
+      "starting_at": "| Failure, redundancy, quality | Learn from",
+      "role": "States the working practice.",
+      "name": "| Failure, redundancy, quality | Learn from",
+      "reason": "The working agreement supplies this guidance at session start. Seeing it only after a file read would show seen_only_as_read."
+    },
+    {
+      "path": "README.md",
+      "starting_at": "Checks accumulate with the system. Compiler and",
+      "role": "Specifies the project contract or illustrates the behavior.",
+      "name": "Checks accumulate with the system. Compiler and",
+      "reason": "The working agreement refers agents to the README for project goals and harness design. This is on-demand guidance: seen_only_as_read."
+    },
+    {
+      "path": "README.md",
+      "starting_at": "With that path working, we exercise two",
+      "role": "Specifies the project contract or illustrates the behavior.",
+      "name": "With that path working, we exercise two",
+      "reason": "The working agreement refers agents to the README for project goals and harness design. This is on-demand guidance: seen_only_as_read."
+    }
+  ],
+  "format": 5
+}

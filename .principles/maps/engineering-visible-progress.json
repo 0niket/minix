@@ -1,0 +1,27 @@
+{
+  "description": "Report observed behavior and a replay command. Identify planned capabilities and the source of the evidence.",
+  "members": [
+    {
+      "path": "AGENTS.md",
+      "starting_at": "7. Measure engineering progress by behavior we",
+      "role": "States the working practice.",
+      "name": "7. Measure engineering progress by behavior we",
+      "reason": "The working agreement supplies this guidance at session start. Seeing it only after a file read would show seen_only_as_read."
+    },
+    {
+      "path": "AGENTS.md",
+      "starting_at": "Close by showing the actual result, one",
+      "role": "States the working practice.",
+      "name": "Close by showing the actual result, one",
+      "reason": "The working agreement supplies this guidance at session start. Seeing it only after a file read would show seen_only_as_read."
+    },
+    {
+      "path": "README.md",
+      "starting_at": "**Project status.** We’re at the design stage.",
+      "role": "Specifies the project contract or illustrates the behavior.",
+      "name": "**Project status.** We’re at the design stage.",
+      "reason": "The working agreement refers agents to the README for project goals and harness design. This is on-demand guidance: seen_only_as_read."
+    }
+  ],
+  "format": 5
+}

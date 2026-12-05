@@ -1,0 +1,20 @@
+{
+  "description": "Use the section’s vocabulary consistently across examples, code, tests and traces.",
+  "members": [
+    {
+      "path": "AGENTS.md",
+      "starting_at": "Use the current section’s vocabulary in examples,",
+      "role": "States the working practice.",
+      "name": "Use the current section’s vocabulary in examples,",
+      "reason": "The working agreement supplies this guidance at session start. Seeing it only after a file read would show seen_only_as_read."
+    },
+    {
+      "path": "README.md",
+      "starting_at": "For example, Chapter 2 introduces IPC in",
+      "role": "Specifies the project contract or illustrates the behavior.",
+      "name": "For example, Chapter 2 introduces IPC in",
+      "reason": "The working agreement refers agents to the README for project goals and harness design. This is on-demand guidance: seen_only_as_read."
+    }
+  ],
+  "format": 5
+}

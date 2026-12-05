@@ -1,0 +1,20 @@
+{
+  "description": "Keep one authoritative implementation and exercise the real kernel logic in host tests.",
+  "members": [
+    {
+      "path": "AGENTS.md",
+      "starting_at": "| Shared code, code and tests, single",
+      "role": "States the working practice.",
+      "name": "| Shared code, code and tests, single",
+      "reason": "The working agreement supplies this guidance at session start. Seeing it only after a file read would show seen_only_as_read."
+    },
+    {
+      "path": "README.md",
+      "starting_at": "For the receive story, a host test",
+      "role": "Specifies the project contract or illustrates the behavior.",
+      "name": "For the receive story, a host test",
+      "reason": "The working agreement refers agents to the README for project goals and harness design. This is on-demand guidance: seen_only_as_read."
+    }
+  ],
+  "format": 5
+}

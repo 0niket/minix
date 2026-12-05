@@ -1,0 +1,20 @@
+{
+  "description": "Finish small verified increments and minimize unfinished work.",
+  "members": [
+    {
+      "path": "AGENTS.md",
+      "starting_at": "3. Release small working increments frequently.",
+      "role": "States the working practice.",
+      "name": "3. Release small working increments frequently.",
+      "reason": "The working agreement supplies this guidance at session start. Seeing it only after a file read would show seen_only_as_read."
+    },
+    {
+      "path": "AGENTS.md",
+      "starting_at": "| Flow, baby steps | Keep one",
+      "role": "States the working practice.",
+      "name": "| Flow, baby steps | Keep one",
+      "reason": "The working agreement supplies this guidance at session start. Seeing it only after a file read would show seen_only_as_read."
+    }
+  ],
+  "format": 5
+}

@@ -75,3 +75,17 @@ Use Beck and Andres’s second edition as the reference for the inventory below.
 | Root-cause analysis | Reproduce defects and address the conditions that allowed them through. |
 | Shared code, code and tests, single code base | Maintain collective ownership, one authoritative implementation, common coding conventions, and executable examples alongside it. |
 | Pay-per-use | This commercial practice becomes relevant if the project ever serves paying users. |
+
+## Applying XP to the harness
+
+Consult the local engineering reference in `tmp/extreme-programming-explained-2e.pdf`. The principle maps use `learning-` and `engineering-` prefixes. Run `principles list-principles --lines` for the inventory.
+
+Find where work waits, measure the bottleneck, improve it, and measure again. Revisit estimates against completed stories.
+
+Choose a design that passes the tests, eliminates duplicated knowledge, expresses intent, and minimizes elements, in that order. Introduce abstractions when concrete examples reveal a shared responsibility. Keep representation changes within the component that owns the decision.
+
+Keep behavior working through each design transition and retire superseded paths at the end. Update affected examples, code, tests, traces, and guidance together when a behavioral rule changes.
+
+Derive expected results from the contract. Inspect the design when behavioral tests require extensive access to internals. Reproduce escaped defects at the observable boundary, narrow the cause, and retain regression coverage.
+
+Resolve disputed assumptions with small experiments. Keep scaffolding only while it serves a current purpose. Commit source, tests, configuration, and guidance with a clear use. Store generated evidence and private material under ignored `tmp/`.

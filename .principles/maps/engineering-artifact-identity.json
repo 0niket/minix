@@ -1,0 +1,27 @@
+{
+  "description": "Bind build, run, test and debug to the same machine and identifiable image with matching symbols. Preserve the revision in CI.",
+  "members": [
+    {
+      "path": "AGENTS.md",
+      "starting_at": "Use the README’s harness contract as it",
+      "role": "States the working practice.",
+      "name": "Use the README’s harness contract as it",
+      "reason": "The working agreement supplies this guidance at session start. Seeing it only after a file read would show seen_only_as_read."
+    },
+    {
+      "path": "README.md",
+      "starting_at": "Each small integrated change should run `make",
+      "role": "Specifies the project contract or illustrates the behavior.",
+      "name": "Each small integrated change should run `make",
+      "reason": "The working agreement refers agents to the README for project goals and harness design. This is on-demand guidance: seen_only_as_read."
+    },
+    {
+      "path": "README.md",
+      "starting_at": "We’ll target a single 32-bit x86 CPU",
+      "role": "Specifies the project contract or illustrates the behavior.",
+      "name": "We’ll target a single 32-bit x86 CPU",
+      "reason": "The working agreement refers agents to the README for project goals and harness design. This is on-demand guidance: seen_only_as_read."
+    }
+  ],
+  "format": 5
+}

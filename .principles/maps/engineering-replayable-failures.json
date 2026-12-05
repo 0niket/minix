@@ -1,0 +1,27 @@
+{
+  "description": "Classify failures by stage and retain the first failed expectation, image identity, trace and replay command.",
+  "members": [
+    {
+      "path": "AGENTS.md",
+      "starting_at": "Close by showing the actual result, one",
+      "role": "States the working practice.",
+      "name": "Close by showing the actual result, one",
+      "reason": "The working agreement supplies this guidance at session start. Seeing it only after a file read would show seen_only_as_read."
+    },
+    {
+      "path": "README.md",
+      "starting_at": "Every guest test will have a host-side",
+      "role": "Specifies the project contract or illustrates the behavior.",
+      "name": "Every guest test will have a host-side",
+      "reason": "The working agreement refers agents to the README for project goals and harness design. This is on-demand guidance: seen_only_as_read."
+    },
+    {
+      "path": "README.md",
+      "starting_at": "| `make test CASE=…` | One reproducible",
+      "role": "Specifies the project contract or illustrates the behavior.",
+      "name": "| `make test CASE=…` | One reproducible",
+      "reason": "The working agreement refers agents to the README for project goals and harness design. This is on-demand guidance: seen_only_as_read."
+    }
+  ],
+  "format": 5
+}

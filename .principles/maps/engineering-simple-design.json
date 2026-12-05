@@ -1,0 +1,13 @@
+{
+  "description": "Apply simple design in order of passing tests, eliminating duplication, expressing intent and minimizing elements.",
+  "members": [
+    {
+      "path": "AGENTS.md",
+      "starting_at": "Choose a design that passes the tests,",
+      "role": "States the working practice.",
+      "name": "Choose a design that passes the tests,",
+      "reason": "The working agreement supplies this guidance at session start. Seeing it only after a file read would show seen_only_as_read."
+    }
+  ],
+  "format": 5
+}

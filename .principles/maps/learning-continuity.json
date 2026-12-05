@@ -1,0 +1,27 @@
+{
+  "description": "Record progress, replay and recall cues after learning and resume from the checkpoint.",
+  "members": [
+    {
+      "path": "AGENTS.md",
+      "starting_at": "Use retrieval across sessions. Ask a short",
+      "role": "States the working practice.",
+      "name": "Use retrieval across sessions. Ask a short",
+      "reason": "The working agreement supplies this guidance at session start. Seeing it only after a file read would show seen_only_as_read."
+    },
+    {
+      "path": "CLAUDE.md",
+      "starting_at": "Follow the book in printed section order.",
+      "role": "Restates the practice for Claude sessions.",
+      "name": "Follow the book in printed section order.",
+      "reason": "Claude project instructions restate the shared agreement. Seeing the passage only after reading the file would show seen_only_as_read."
+    },
+    {
+      "path": "README.md",
+      "starting_at": "We close with one changed condition to",
+      "role": "Specifies the project contract or illustrates the behavior.",
+      "name": "We close with one changed condition to",
+      "reason": "The working agreement refers agents to the README for project goals and harness design. This is on-demand guidance: seen_only_as_read."
+    }
+  ],
+  "format": 5
+}
