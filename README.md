@@ -10,7 +10,7 @@ We’re building a small operating system from scratch to understand how a machi
 | --- | --- |
 | Verified | In a disposable Git repository the contribution hook accepted section-specific and project-wide subjects with plain titles, prose bodies and principle bullets. Invalid messages and unknown principle IDs were rejected. |
 | Replay | Run `python3 tests/test_commit_message.py` from the repository root. |
-| Next open task | Assemble and boot a silent fixture in QEMU. Show that the check fails when the expected serial event is missing, then emit the event and see the check pass. See the [first harness checkpoint](#first-harness-checkpoint). |
+| Next open task | Assemble and boot a silent fixture in QEMU. Show that the check fails when the expected serial event is missing, then emit the event and see the check pass. |
 
 ## Contributing at your own pace
 
@@ -89,9 +89,3 @@ Checks accumulate with the system. Compiler and linker checks will catch warning
 Every guest test will have a host-side timeout and a disposable disk or read-only image. A failure should tell us whether the build failed, the emulator failed to start, the guest asserted, or the deadline expired before the expected event arrived. It should retain the image identity, serial trace, and replay command. Generated images, logs, debugger captures, and local reference material belong under the repository’s ignored `tmp/` directory.
 
 Each small integrated change should run `make check` from a clean checkout in CI, followed by `make test-all` on that revision. CI should record the revision and image identity alongside the failing case. A broken shared build becomes the pair’s next task.
-
-## First harness checkpoint
-
-The AI partner builds this fixture alongside the reading. The fixture takes the path the learner’s kernel will take. We assemble it, link it, boot its image, and observe one known serial event. First we make the check expect the event and watch it fail when the fixture stays silent. Then we emit the event and see the check pass.
-
-With that path working, we exercise two failures separately. A damaged boot signature should fail image validation before QEMU starts. A valid guest that loops should reach the runner’s deadline and leave a trace. Finally, we verify that GDB can stop at a named instruction in the fixture. These checks establish that the tools are ready when a book section calls for them.
