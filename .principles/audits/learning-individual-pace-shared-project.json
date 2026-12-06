@@ -3,15 +3,15 @@
   "format_first_release": "0.0.4",
   "principle_id": "learning-individual-pace-shared-project",
   "status": "completed",
-  "map_version": "f581c4225698c9dc29efc4802f54ba754cf307cc15c6c74b51f7fb6c40b04558",
-  "base_commit": "8679cd0c6d0b6c9410e090d507b27680141036ca",
-  "audited_at": "2026-12-06T11:57:28Z",
+  "map_version": "4558a55a59e871429fe1c323e221be43efe1a6a3c0452e5c736c00732b792246",
+  "base_commit": "50210616a4e7e152e64a16cf71f0588fd6f5d16c",
+  "audited_at": "2026-12-06T12:01:47Z",
   "members": {
     "AGENTS.md@Resume teaching from the individual learner": {
-      "sha256": "a6efa45a45840262364f5fbbab5e66f634326eddf90442934ec9443102c47d81",
+      "sha256": "c9aea16ba57a6eab1fdf5b00e2b9907ac4adacae074d4db409bc026b9188be53",
       "assessment": {
-        "assessed_at": "2026-12-06T11:57:28Z",
-        "assessment": "The session instruction tells the agent which checkpoint to use for teaching and which status to consult for engineering. The link keeps the handoff mechanics in the README.",
+        "assessed_at": "2026-12-06T12:01:47Z",
+        "assessment": "The short session instruction separates the private learning checkpoint from verified contributions on main. The README link supplies the full workflow.",
         "delivery": "not_observed",
         "evidence": [
           {
@@ -20,17 +20,17 @@
           }
         ],
         "evidence_sha256": [
-          "a6efa45a45840262364f5fbbab5e66f634326eddf90442934ec9443102c47d81"
+          "c9aea16ba57a6eab1fdf5b00e2b9907ac4adacae074d4db409bc026b9188be53"
         ],
         "entry_sha256": "ee7cbcc144bdbcb6312d8536f2ac8028bf0ee513716237800ff68cc0473a659f",
         "loads_sha256": "46f6d1b671d3df14bd097b41f5481470a596ae50826e4a90657dc2874cc21e25"
       }
     },
     "CLAUDE.md@Each contributor sets their learning pace.": {
-      "sha256": "4565f8cdc063f2be3045fd7dc521e1cf66f990e5bf1a430b362e11af657c04c0",
+      "sha256": "75a7660563e27c69c8a74e15fe5481104c3b4a321a376b6f2217984b222dbe06",
       "assessment": {
-        "assessed_at": "2026-12-06T11:57:28Z",
-        "assessment": "The short project instruction identifies the individual learner as the owner of the reading position, preventing a shared milestone from resetting a session.",
+        "assessed_at": "2026-12-06T12:01:47Z",
+        "assessment": "A single sentence links the personal learning pace to a shared integration destination and refers to the contributor guide.",
         "delivery": "not_observed",
         "evidence": [
           {
@@ -39,17 +39,17 @@
           }
         ],
         "evidence_sha256": [
-          "4565f8cdc063f2be3045fd7dc521e1cf66f990e5bf1a430b362e11af657c04c0"
+          "75a7660563e27c69c8a74e15fe5481104c3b4a321a376b6f2217984b222dbe06"
         ],
         "entry_sha256": "881fd5d00a613e36317bbf8523ab74aa77dd602dff6480f90a716f83799b1d5c",
         "loads_sha256": "99d9583b47e7a048e2a0cd1b087904ee43e55dadf0683169c318e280d969be57"
       }
     },
     "README.md#Contributing at your own pace": {
-      "sha256": "2ab3bf36186ff44966cff7f56961dcdfb6b213d7d84934698b8de9308dfb0b18",
+      "sha256": "f4073b80fe97524d108f5b78ab47dd4b33f5f195a73872eba9b295c8cc35de4b",
       "assessment": {
-        "assessed_at": "2026-12-06T11:57:28Z",
-        "assessment": "The contributor section explains local progress and the draft PR path with concrete merge conditions. Its on-demand detail lets contributors pick up a verified milestone independently.",
+        "assessed_at": "2026-12-06T12:01:47Z",
+        "assessment": "The contributor guide makes integration concrete: start on current main, verify a small increment, push directly, and rerun checks if main moves. Details are consulted when contributing.",
         "delivery": "not_observed",
         "evidence": [
           {
@@ -58,7 +58,7 @@
           }
         ],
         "evidence_sha256": [
-          "2ab3bf36186ff44966cff7f56961dcdfb6b213d7d84934698b8de9308dfb0b18"
+          "f4073b80fe97524d108f5b78ab47dd4b33f5f195a73872eba9b295c8cc35de4b"
         ],
         "entry_sha256": "2f69baa33e3c846e068d02dfc69d83e14e6b61f9f0c00423c1890601aeb69422",
         "loads_sha256": "46f6d1b671d3df14bd097b41f5481470a596ae50826e4a90657dc2874cc21e25"
@@ -66,5 +66,5 @@
     }
   },
   "findings": [],
-  "judged_against": "6fa103a33d28c1cfaa1ac48102c774b3ffd79fe4f939e7118956c1132d60f3ef"
+  "judged_against": "77670bbaa75dd74472dcecb40fd8f5a5352151558a8bbeaa5cb088cf3c63c9a3"
 }
