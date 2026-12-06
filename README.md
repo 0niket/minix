@@ -8,7 +8,7 @@ We’re building a small operating system from scratch to understand how a machi
 
 | Shared handoff | Latest result |
 | --- | --- |
-| Verified | In a disposable Git repository the contribution hook rejected six invalid messages and accepted both a section-specific host example and a project-wide tooling example. |
+| Verified | In a disposable Git repository the contribution hook rejected six invalid messages and accepted bracketed commits for book sections and project-wide work, including a commit citing multiple principles. |
 | Replay | Run `python3 tests/test_commit_message.py` from the repository root. |
 | Next open task | Assemble and boot a silent fixture in QEMU. Show that the check fails when the expected serial event is missing, then emit the event and see the check pass. See the [first harness checkpoint](#first-harness-checkpoint). |
 
@@ -22,7 +22,7 @@ We practice trunk-based development. Work directly on `main`, pull the latest ch
 
 For each new clone, enable the repository’s Git hook with `git config --local core.hooksPath .githooks`. It uses Git and Python 3. If the checkout already has custom hooks, have its existing `commit-msg` hook call `.githooks/commit-msg "$1"` and propagate a failure.
 
-Agents use the repo-local [minix-commit skill and example](.agents/skills/minix-commit/SKILL.md) before composing a commit. The Git hook checks the message automatically at commit time, including commits made from a terminal. The contributor supplies the observations and replay command. To review the history for one section, run `git log --fixed-strings --grep='Book: §2.2' --format=full`.
+Agents use the repo-local [minix-commit skill and example](.agents/skills/minix-commit/SKILL.md) before composing a commit. The Git hook checks the message automatically at commit time, including commits made from a terminal. The contributor supplies the observations and replay command. To review the history for one section, run `git log --fixed-strings --grep='[Chapter 2] [§2.2]' --format=full`.
 
 ## Install the Principles plugin
 

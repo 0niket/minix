@@ -13,25 +13,28 @@ def reject(message):
 raw = Path(sys.argv[1]).read_bytes()
 clean = subprocess.run(["git", "stripspace", "--strip-comments"], input=raw,
                        capture_output=True, check=True).stdout
-trailers = subprocess.run(["git", "interpret-trailers", "--parse"], input=clean,
-                          capture_output=True, check=True).stdout.decode("utf-8", "replace")
-fields = {}
-for line in trailers.splitlines():
-    key, _, value = line.partition(":")
-    fields.setdefault(key.lower(), []).append(value.strip())
+lines = clean.decode("utf-8", "replace").splitlines()
+subject = lines[0] if lines else ""
+header = re.fullmatch(r"\[(Chapter [1-6]|project-wide)\] \[(§[1-6](?:\.[0-9]+)*|n/a)\] \[([^\[\]]+)\]", subject)
+if not header or not header[3].strip():
+    reject("Use a subject such as [Chapter 1] [§1.1] [Read one byte]")
+chapter, section, _ = header.groups()
+expected = "n/a" if chapter == "project-wide" else "§" + chapter.split()[1]
+if section.split(".")[0] != expected:
+    reject("The section must match the chapter; use [project-wide] [n/a] for shared tooling")
 
-for field in ("Book", "Prerequisites", "Harness", "Evidence", "Replay", "Practice"):
-    values = fields.get(field.lower(), [])
-    if len(values) != 1 or not values[0]:
-        reject(f"Provide exactly one nonempty {field} trailer")
-
-if not re.fullmatch(r"project-wide|§[1-6](?:\.[0-9]+)*", fields["book"][0]):
-    reject("Book must be a printed section such as §1.1 or project-wide")
-if fields["harness"][0] not in {"host", "guest", "host+guest", "meta", "none"}:
-    reject("Harness must be host, guest, host+guest, meta or none")
-practice = re.fullmatch(r"([a-z0-9]+(?:-[a-z0-9]+)*) +[-—] +(\S.*)", fields["practice"][0])
-if not practice:
-    reject("Practice must give a mapped principle ID, a dash and evidence")
-path = f".principles/maps/{practice[1]}.json"
-if subprocess.run(["git", "cat-file", "-e", f":{path}"], stderr=subprocess.DEVNULL).returncode:
-    reject(f"Practice refers to a principle missing from the staged project: {practice[1]}")
+# Take the last bracketed field as the principle list. The body can span lines
+# and can quote text containing brackets, including an array index or trace.
+content = "\n".join(lines[1:]).strip()
+fields = re.fullmatch(r"\[(.*)\]\s+\[([^\[\]\n]*)\]", content, re.DOTALL)
+if not fields:
+    reject("Follow the subject with a bracketed body and a bracketed principle list")
+if not fields[1].strip():
+    reject("Describe the change and its evidence in the commit body")
+for item in fields[2].split(","):
+    principle = item.strip()
+    if not re.fullmatch(r"[a-z0-9]+(?:-[a-z0-9]+)*", principle):
+        reject("List mapped principle IDs separated by commas")
+    path = f".principles/maps/{principle}.json"
+    if subprocess.run(["git", "cat-file", "-e", f":{path}"], stderr=subprocess.DEVNULL).returncode:
+        reject(f"Unknown staged principle: {principle}")

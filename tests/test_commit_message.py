@@ -6,15 +6,13 @@ import tempfile
 import unittest
 
 ROOT = Path(__file__).resolve().parents[1]
-MESSAGE = """Exercise a host file read
+MESSAGE = """[Chapter 1] [§1.1] [Exercise a host file read]
 
-Book: §1.1
-Prerequisites: existing host file
-Harness: host
-Evidence: the caller observed one byte
-Replay: python3 read_one.py
-Practice: learning-observable-predictions — compared the read with the prediction
+[Using an existing host file, the caller observed one byte.
+Replay with python3 read_one.py.]
+[learning-observable-predictions]
 """
+
 
 
 class CommitMessageTest(unittest.TestCase):
@@ -34,24 +32,30 @@ class CommitMessageTest(unittest.TestCase):
             path = Path(directory, ".principles/maps/learning-observable-predictions.json")
             path.parent.mkdir(parents=True)
             path.write_text("{}")
+            path.with_name("engineering-test-first.json").write_text("{}")
             git("add", ".")
 
             def commit(message):
                 return git("commit", "--allow-empty", "-F", "-", message=message, check=False)
 
             for message, diagnostic in [
-                ("Bare subject", "Book"),
-                (MESSAGE.replace("§1.1", "sometime"), "Book"),
-                (MESSAGE.replace("Harness: host", "Harness: simulator"), "Harness"),
-                (MESSAGE.replace("Evidence: the caller observed one byte", "Evidence: "), "Evidence"),
-                (MESSAGE.replace("learning-observable-predictions", "unknown-rule"), "Practice"),
-                (MESSAGE + "Book: §2.1\n", "Book"),
+                ("Bare subject", "subject"),
+                (MESSAGE.replace("[§1.1]", "[§2.1]"), "chapter"),
+                (MESSAGE.replace("[Exercise a host file read]", "[]"), "subject"),
+                (MESSAGE.replace(MESSAGE.split("\n\n")[1].split("\n[learning")[0], "[]"), "body"),
+                (MESSAGE.replace("learning-observable-predictions", "unknown-rule"), "principle"),
+                (MESSAGE.replace("[learning-observable-predictions]", ""), "principle"),
             ]:
                 with self.subTest(diagnostic=diagnostic, message=message):
                     result = commit(message)
                     self.assertNotEqual(result.returncode, 0)
                     self.assertIn(diagnostic, result.stderr)
-            for message in [MESSAGE, MESSAGE.replace("§1.1", "project-wide").replace("Harness: host", "Harness: meta")]:
+            for message in [
+                MESSAGE,
+                MESSAGE.replace("[Chapter 1] [§1.1]", "[project-wide] [n/a]"),
+                MESSAGE.replace("learning-observable-predictions]", "learning-observable-predictions, engineering-test-first]"),
+                MESSAGE.replace("file, the caller", "file [fixture], the caller"),
+            ]:
                 result = commit(message)
                 self.assertEqual(result.returncode, 0, result.stderr)
 
