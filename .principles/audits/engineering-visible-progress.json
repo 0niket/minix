@@ -3,10 +3,54 @@
   "format_first_release": "0.0.4",
   "principle_id": "engineering-visible-progress",
   "status": "completed",
-  "map_version": "ce150bcb324548535abfd4b8ef47058aa92a40add99b147f4420746f89d5914d",
-  "base_commit": "6b9fb36720df57071b01fa4840367c0c02655c20",
-  "audited_at": "2026-12-06T12:02:34Z",
+  "map_version": "9341f017e1d2dcb1eef5c37b40513520ce9b66a9cb9a2d4d3b23149d80e4ef02",
+  "base_commit": "a6f8008424b67b0c05c125a789a24dad0a76b976",
+  "audited_at": "2026-12-06T12:06:08Z",
   "members": {
+    ".agents/skills/minix-commit/SKILL.md#Record a MINIX contribution": {
+      "sha256": "6dadef30a3cba89327252862dfacc35113972941e546290088ffdc9db1aaf6f7",
+      "assessment": {
+        "assessed_at": "2026-12-06T12:06:08Z",
+        "assessment": "A commit-specific entrypoint keeps the evidence format out of general instructions and tells the agent to tie the practice claim to observed results.",
+        "delivery": "not_observed",
+        "evidence": [
+          {
+            "path": ".agents/skills/minix-commit/SKILL.md",
+            "heading": "Record a MINIX contribution"
+          }
+        ],
+        "evidence_sha256": [
+          "6dadef30a3cba89327252862dfacc35113972941e546290088ffdc9db1aaf6f7"
+        ],
+        "entry_sha256": "5c14131becc1430ddf9ff4277036ffbcaef8941d363c82313fd2f85b3060cc63",
+        "loads_sha256": "46f6d1b671d3df14bd097b41f5481470a596ae50826e4a90657dc2874cc21e25"
+      }
+    },
+    ".githooks/commit-msg": {
+      "sha256": "d21ec9ee69d23542027b479e28e076b4e310695f550930201d6002c9c5e7ee0a",
+      "assessment": {
+        "assessed_at": "2026-12-06T12:06:08Z",
+        "observed_at": "2026-12-06T12:06:08Z",
+        "assessment": "The enabled repository hook validates Git trailers and a principle present in the commit index. It leaves semantic review to the contributor.",
+        "delivery": "observed",
+        "observation": "Six malformed commits failed and both section-specific and project-wide messages succeeded in disposable Git history.",
+        "evidence": [
+          {
+            "path": ".githooks/commit-msg"
+          }
+        ],
+        "evidence_sha256": [
+          "d21ec9ee69d23542027b479e28e076b4e310695f550930201d6002c9c5e7ee0a"
+        ],
+        "entry_sha256": "3afcfaf53592315f80716b1ec5e55383474eac8113aacf66499e3c37081c8870",
+        "loads_sha256": "46f6d1b671d3df14bd097b41f5481470a596ae50826e4a90657dc2874cc21e25"
+      },
+      "check_result": {
+        "command": "python3 tests/test_commit_message.py",
+        "exit_status": 0,
+        "review_basis": "Self-reviewed by the agent against the README replay and the six trailers specified in the skill."
+      }
+    },
     "AGENTS.md@7. Measure engineering progress by behavior we": {
       "sha256": "01f6f08f2613549695c0c71da2ee53325fce8d39ee5f89dabac3e434b8760608",
       "assessment": {
@@ -46,11 +90,11 @@
       }
     },
     "README.md#Project status": {
-      "sha256": "c1316129f4cfe620295897d9f86ec0c4e82c7efeda79c66f936b8ee83abd5973",
+      "sha256": "85913bc272b00bb8c25a1ecc73af9f33bc89b13c51bc197298f79b857d3de652",
       "key": "README.md@**Project status.** We’re at the design stage.",
       "assessment": {
-        "assessed_at": "2026-12-06T12:02:34Z",
-        "assessment": "The top-level status gives the current evidence, its replay and a separately labeled boot-fixture task. The stable heading can be consulted directly as milestones change.",
+        "assessed_at": "2026-12-06T12:06:08Z",
+        "assessment": "The shared handoff records a reproducible tooling result and distinguishes the upcoming QEMU fixture.",
         "delivery": "not_observed",
         "evidence": [
           {
@@ -59,7 +103,7 @@
           }
         ],
         "evidence_sha256": [
-          "c1316129f4cfe620295897d9f86ec0c4e82c7efeda79c66f936b8ee83abd5973"
+          "85913bc272b00bb8c25a1ecc73af9f33bc89b13c51bc197298f79b857d3de652"
         ],
         "entry_sha256": "b5c73c154a07b7a293b7589332c1553735de8b7f8ddd683081d2293d1f3d0b5f",
         "loads_sha256": "46f6d1b671d3df14bd097b41f5481470a596ae50826e4a90657dc2874cc21e25"
