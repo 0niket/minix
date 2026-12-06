@@ -2,6 +2,12 @@
 
 We’re building a small operating system from scratch to understand how a machine boots, runs processes, and lets them communicate. Our guide is Andrew S. Tanenbaum and Albert S. Woodhull’s *Operating Systems: Design and Implementation*, third edition. We’ll follow it chapter by chapter, write our own implementation, and use MINIX 3 as a reference when comparing design decisions.
 
+## Contributing at your own pace
+
+Each contributor follows the book at their own pace and keeps their reading position in the ignored `tmp/learning.md` of their own checkout. Together we build one OS and the harness that verifies it. Use **Project status** below to pick up shared work. When a PR advances that milestone, record the section, the verified behavior, its replay command where applicable, and the next open task.
+
+To work ahead, open a draft PR from a branch and name the book section, the behavior you expect, and its prerequisites. For example, someone studying Chapter 2 can prepare an IPC example while another learner is at §1.1. Merge the slice when its prerequisites are on `main` and a reviewer can reproduce the behavior against the shared implementation. Each learner then resumes from their own checkpoint.
+
 ## Install the Principles plugin
 
 This repository uses Principles to maintain its learning and engineering maps in `.principles/`. Install the plugin once in the agent client you use. It requires Ruby 3.4.2 or later in the 3.4 series. If Ruby is missing, the plugin’s `setup-ruby` skill can help. [Public Principles repository and installation guide](https://github.com/realfastAI/principles#install)

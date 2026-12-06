@@ -1,0 +1,27 @@
+{
+  "description": "Each contributor owns their learning pace and local checkpoint. Contributors advance one shared OS and harness through reproducible increments whose prerequisites are in place.",
+  "members": [
+    {
+      "path": "AGENTS.md",
+      "starting_at": "Resume teaching from the individual learner",
+      "role": "Directs the agent to the learner checkpoint or shared project status for the task at hand.",
+      "name": "Select the appropriate checkpoint",
+      "reason": "Project instructions carry the handoff rule when the agent starts. A record showing it only after opening the file would show seen_only_as_read."
+    },
+    {
+      "path": "CLAUDE.md",
+      "starting_at": "Each contributor sets their learning pace.",
+      "role": "Points Claude sessions to the shared contribution workflow.",
+      "name": "Claude contributor handoff",
+      "reason": "The Claude project instructions introduce the two responsibilities at startup. A record containing it only after a file read would show seen_only_as_read."
+    },
+    {
+      "path": "README.md",
+      "section": "Contributing at your own pace",
+      "role": "Defines personal and project progress, handoff and integration.",
+      "name": "Contributor workflow",
+      "reason": "Contributors consult the README when picking up work, so this section is guidance seen_only_as_read."
+    }
+  ],
+  "format": 5
+}
