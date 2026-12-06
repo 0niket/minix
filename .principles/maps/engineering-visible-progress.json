@@ -17,10 +17,11 @@
     },
     {
       "path": "README.md",
-      "starting_at": "**Project status.** We’re at the design stage.",
+      "section": "Project status",
       "role": "Specifies the project contract or illustrates the behavior.",
-      "name": "**Project status.** We’re at the design stage.",
-      "reason": "The working agreement refers agents to the README for project goals and harness design. This is on-demand guidance: seen_only_as_read."
+      "name": "Shared milestone and replay",
+      "reason": "The working agreement refers agents to the README for project goals and harness design. This is on-demand guidance: seen_only_as_read.",
+      "key": "README.md@**Project status.** We’re at the design stage."
     }
   ],
   "format": 5

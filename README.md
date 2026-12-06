@@ -2,9 +2,19 @@
 
 We’re building a small operating system from scratch to understand how a machine boots, runs processes, and lets them communicate. Our guide is Andrew S. Tanenbaum and Albert S. Woodhull’s *Operating Systems: Design and Implementation*, third edition. We’ll follow it chapter by chapter, write our own implementation, and use MINIX 3 as a reference when comparing design decisions.
 
+## Project status
+
+**Current milestone on `main` — build the first boot fixture.** The OS is at the design stage. The reading starts at §1.1, *What Is an Operating System?* Each contributor tracks their own reading position locally.
+
+| Shared handoff | Latest result |
+| --- | --- |
+| Verified | The Principles audit found all 99 mapped guidance references current. |
+| Replay | Run `principles list-member-problems --short` from the repository root after [installing Principles](#install-the-principles-plugin). |
+| Next open task | Assemble and boot a silent fixture in QEMU. Show that the check fails when the expected serial event is missing, then emit the event and see the check pass. See the [first harness checkpoint](#first-harness-checkpoint). |
+
 ## Contributing at your own pace
 
-Each contributor follows the book at their own pace and keeps their reading position in the ignored `tmp/learning.md` of their own checkout. Together we build one OS and the harness that verifies it. Use **Project status** below to pick up shared work. When a contribution advances that milestone, record the section, the verified behavior, its replay command where applicable, and the next open task.
+Each contributor follows the book at their own pace and keeps their reading position in the ignored `tmp/learning.md` of their own checkout. Together we build one OS and the harness that verifies it. Pick up shared work from [Project status](#project-status). When a commit on `main` advances the milestone, update that section in the same commit with the book section, verified behavior, replay command where applicable, and next open task.
 
 We practice trunk-based development. Work directly on `main`, pull the latest changes, and choose a small increment whose prerequisites are already present. For example, a contributor can add a Chapter 2 IPC example once the shared kernel supports the behavior, even while another learner is at §1.1. Verify the increment, commit it to `main`, and push promptly so others can build on it. If `main` advances first, integrate the new commits and rerun the relevant checks before pushing.
 
@@ -43,8 +53,6 @@ The third edition sets the sequence for our sessions. We follow the sections wit
 | 6 | Reading List and Bibliography |
 
 We begin with §1.1, *What Is an Operating System?* The authors present two views of the OS: the extended machine and the resource manager. For our first discussion, pick a disk read and explain it from each viewpoint. Then follow §1.2 on OS history, §1.3 on concepts, §1.4 on system calls, §1.5 on structure, §1.6 on the rest of the book, and §1.7 and the chapter problems.
-
-**Project status.** We’re at the design stage. The first engineering story is the build and test harness. The commands below describe its intended interface.
 
 ## How we learn while building
 
