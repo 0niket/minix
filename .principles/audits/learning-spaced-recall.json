@@ -46,7 +46,7 @@
       }
     },
     "CLAUDE.md@Follow the book in printed section order.": {
-      "sha256": "5335a1ae0970b232235ba172d32780743aa4ddd20c9ed2667b79d9963d8be39e",
+      "sha256": "4b7e617f4a058ae9157d62df5a0c4a343bab5b659c4da546ce4489e63ab8921e",
       "assessment": {
         "assessed_at": "2026-12-05T07:01:40Z",
         "assessment": "The short session summary reinforces spaced recall. The passage earns its place in the shared session instructions.",
@@ -62,7 +62,18 @@
         ],
         "entry_sha256": "012e224cf2336ed2d6925301eb93a445d4f359f003246bb4656c6fd377c536d6",
         "loads_sha256": "99d9583b47e7a048e2a0cd1b087904ee43e55dadf0683169c318e280d969be57"
-      }
+      },
+      "acknowledgements": [
+        {
+          "from_sha256": "5335a1ae0970b232235ba172d32780743aa4ddd20c9ed2667b79d9963d8be39e",
+          "to_sha256": "4b7e617f4a058ae9157d62df5a0c4a343bab5b659c4da546ce4489e63ab8921e",
+          "commit": "8679cd0c6d0b6c9410e090d507b27680141036ca",
+          "reason": "Earlier ideas are still revisited from memory at spaced intervals.",
+          "acknowledged_at": "2026-12-06T11:57:25Z",
+          "deferred_findings": [],
+          "accepted_findings": []
+        }
+      ]
     },
     "README.md@**Teacher mode.** The AI introduces one idea,": {
       "sha256": "69a91cb5397c607d1f5a05f620e939c30c0c17a0d5d3a927d8c63f1448b424ed",

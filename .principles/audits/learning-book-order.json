@@ -27,7 +27,7 @@
       }
     },
     "CLAUDE.md@Follow the book in printed section order.": {
-      "sha256": "5335a1ae0970b232235ba172d32780743aa4ddd20c9ed2667b79d9963d8be39e",
+      "sha256": "4b7e617f4a058ae9157d62df5a0c4a343bab5b659c4da546ce4489e63ab8921e",
       "assessment": {
         "assessed_at": "2026-12-05T07:01:32Z",
         "assessment": "The short session summary reinforces book order. The passage earns its place in the shared session instructions.",
@@ -43,7 +43,18 @@
         ],
         "entry_sha256": "012e224cf2336ed2d6925301eb93a445d4f359f003246bb4656c6fd377c536d6",
         "loads_sha256": "99d9583b47e7a048e2a0cd1b087904ee43e55dadf0683169c318e280d969be57"
-      }
+      },
+      "acknowledgements": [
+        {
+          "from_sha256": "5335a1ae0970b232235ba172d32780743aa4ddd20c9ed2667b79d9963d8be39e",
+          "to_sha256": "4b7e617f4a058ae9157d62df5a0c4a343bab5b659c4da546ce4489e63ab8921e",
+          "commit": "8679cd0c6d0b6c9410e090d507b27680141036ca",
+          "reason": "The printed reading order stays the same for each learner.",
+          "acknowledged_at": "2026-12-06T11:57:23Z",
+          "deferred_findings": [],
+          "accepted_findings": []
+        }
+      ]
     },
     "README.md@The third edition sets the sequence for": {
       "sha256": "bcc928139aa993371436ad571af7de96e62cae374ec4df9793c73569ae0ccf53",
