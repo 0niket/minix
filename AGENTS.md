@@ -1,7 +1,5 @@
 # Working agreement for this MINIX project
 
-Before creating or amending a commit, use the repository’s [minix-commit skill](.agents/skills/minix-commit/SKILL.md) to record the section served, prerequisites, harness evidence, replay and practice applied.
-
 Use the Principles plugin for work on the project’s mapped guidance. Follow the [README installation and verification steps](README.md#install-the-principles-plugin) when setting up a new agent environment.
 
 Follow *Operating Systems: Design and Implementation*, third edition, in its printed chapter and section order. Open the relevant passage in the local book under `tmp/` before teaching it. Use the README for the project goal and harness design. Read the latest session checkpoint when resuming. The starting point is §1.1 until a checkpoint records progress.
@@ -95,3 +93,9 @@ Keep behavior working through each design transition and retire superseded paths
 Derive expected results from the contract. Inspect the design when behavioral tests require extensive access to internals. Reproduce escaped defects at the observable boundary, narrow the cause, and retain regression coverage.
 
 Resolve disputed assumptions with small experiments. Keep scaffolding only while it serves a current purpose. Commit source, tests, configuration, and guidance with a clear use. Store generated evidence and private material under ignored `tmp/`.
+
+## Recording a contribution
+
+In a new clone, enable the Git and Python 3 commit hook with `git config --local core.hooksPath .githooks`. If the checkout already uses custom hooks, have its existing `commit-msg` hook call `.githooks/commit-msg "$1"` and propagate its failure status.
+
+Before creating or amending a commit, use the [minix-commit skill and example](.agents/skills/minix-commit/SKILL.md). Supply the observed result and replay command. Git runs the hook when an agent or a contributor commits from the terminal. To find contributions for a book section, run `git log --fixed-strings --grep='[Chapter 2] [§2.2]' --format=full`.

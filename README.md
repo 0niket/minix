@@ -18,12 +18,6 @@ Each contributor follows the book at their own pace and keeps their reading posi
 
 We practice trunk-based development. Work directly on `main`, pull the latest changes, and choose a small increment whose prerequisites are already present. For example, a contributor can add a Chapter 2 IPC example once the shared kernel supports the behavior, even while another learner is at §1.1. Verify the increment, commit it to `main`, and push promptly so others can build on it. If `main` advances first, integrate the new commits and rerun the relevant checks before pushing.
 
-## Recording a contribution
-
-For each new clone, enable the repository’s Git hook with `git config --local core.hooksPath .githooks`. It uses Git and Python 3. If the checkout already has custom hooks, have its existing `commit-msg` hook call `.githooks/commit-msg "$1"` and propagate a failure.
-
-Agents use the repo-local [minix-commit skill and example](.agents/skills/minix-commit/SKILL.md) before composing a commit. The Git hook checks the message automatically at commit time, including commits made from a terminal. The contributor supplies the observations and replay command. To review the history for one section, run `git log --fixed-strings --grep='[Chapter 2] [§2.2]' --format=full`.
-
 ## Install the Principles plugin
 
 This repository uses Principles to maintain its learning and engineering maps in `.principles/`. Install the plugin once in the agent client you use. It requires Ruby 3.4.2 or later in the 3.4 series. If Ruby is missing, the plugin’s `setup-ruby` skill can help. [Public Principles repository and installation guide](https://github.com/realfastAI/principles#install)
