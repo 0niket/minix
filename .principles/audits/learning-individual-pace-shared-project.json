@@ -46,7 +46,7 @@
       }
     },
     "README.md#Contributing at your own pace": {
-      "sha256": "f4073b80fe97524d108f5b78ab47dd4b33f5f195a73872eba9b295c8cc35de4b",
+      "sha256": "a74ab80104247d16507ad30428726195ac84d66fb41d5296975ce56fe55c0563",
       "assessment": {
         "assessed_at": "2026-12-06T12:01:47Z",
         "assessment": "The contributor guide makes integration concrete: start on current main, verify a small increment, push directly, and rerun checks if main moves. Details are consulted when contributing.",
@@ -62,7 +62,18 @@
         ],
         "entry_sha256": "2f69baa33e3c846e068d02dfc69d83e14e6b61f9f0c00423c1890601aeb69422",
         "loads_sha256": "46f6d1b671d3df14bd097b41f5481470a596ae50826e4a90657dc2874cc21e25"
-      }
+      },
+      "acknowledgements": [
+        {
+          "from_sha256": "f4073b80fe97524d108f5b78ab47dd4b33f5f195a73872eba9b295c8cc35de4b",
+          "to_sha256": "a74ab80104247d16507ad30428726195ac84d66fb41d5296975ce56fe55c0563",
+          "commit": "6b9fb36720df57071b01fa4840367c0c02655c20",
+          "reason": "Contributors still use the shared milestone for trunk work and keep individual checkpoints private. The link now targets the status heading directly.",
+          "acknowledged_at": "2026-12-06T12:02:33Z",
+          "deferred_findings": [],
+          "accepted_findings": []
+        }
+      ]
     }
   },
   "findings": [],

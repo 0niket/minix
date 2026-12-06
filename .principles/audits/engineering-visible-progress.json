@@ -3,9 +3,9 @@
   "format_first_release": "0.0.4",
   "principle_id": "engineering-visible-progress",
   "status": "completed",
-  "map_version": "0cdbf15ded71abeeddca37b199d341638a5a2c347664a417c23d31d79bb891ee",
-  "base_commit": "61f0383683162a8dc7080106aef50cfb100947a7",
-  "audited_at": "2026-12-05T07:01:27Z",
+  "map_version": "ce150bcb324548535abfd4b8ef47058aa92a40add99b147f4420746f89d5914d",
+  "base_commit": "6b9fb36720df57071b01fa4840367c0c02655c20",
+  "audited_at": "2026-12-06T12:02:34Z",
   "members": {
     "AGENTS.md@7. Measure engineering progress by behavior we": {
       "sha256": "01f6f08f2613549695c0c71da2ee53325fce8d39ee5f89dabac3e434b8760608",
@@ -45,22 +45,23 @@
         "loads_sha256": "46f6d1b671d3df14bd097b41f5481470a596ae50826e4a90657dc2874cc21e25"
       }
     },
-    "README.md@**Project status.** We’re at the design stage.": {
-      "sha256": "cbffe43fab96a829d737310e3102a60a459efbefc84feb428938889371c78e2f",
+    "README.md#Project status": {
+      "sha256": "c1316129f4cfe620295897d9f86ec0c4e82c7efeda79c66f936b8ee83abd5973",
+      "key": "README.md@**Project status.** We’re at the design stage.",
       "assessment": {
-        "assessed_at": "2026-12-05T07:01:27Z",
-        "assessment": "The project contract gives the pair an on-demand reference for visible progress. The passage is consulted alongside the story.",
+        "assessed_at": "2026-12-06T12:02:34Z",
+        "assessment": "The top-level status gives the current evidence, its replay and a separately labeled boot-fixture task. The stable heading can be consulted directly as milestones change.",
         "delivery": "not_observed",
         "evidence": [
           {
             "path": "README.md",
-            "starting_at": "**Project status.** We’re at the design stage."
+            "heading": "Project status"
           }
         ],
         "evidence_sha256": [
-          "cbffe43fab96a829d737310e3102a60a459efbefc84feb428938889371c78e2f"
+          "c1316129f4cfe620295897d9f86ec0c4e82c7efeda79c66f936b8ee83abd5973"
         ],
-        "entry_sha256": "653208c051855a6f6fa5b87fcbea209a2c3152db7718979dc2b2d73005ac85bf",
+        "entry_sha256": "b5c73c154a07b7a293b7589332c1553735de8b7f8ddd683081d2293d1f3d0b5f",
         "loads_sha256": "46f6d1b671d3df14bd097b41f5481470a596ae50826e4a90657dc2874cc21e25"
       }
     }
