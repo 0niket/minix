@@ -4,14 +4,14 @@
   "principle_id": "engineering-visible-progress",
   "status": "completed",
   "map_version": "9341f017e1d2dcb1eef5c37b40513520ce9b66a9cb9a2d4d3b23149d80e4ef02",
-  "base_commit": "70ca95c0a70617fd595b1c6b1b95a0430b1a0a3a",
-  "audited_at": "2026-12-06T12:12:13Z",
+  "base_commit": "3afcc9aa07aeafa29392261c16ff389b465e8724",
+  "audited_at": "2026-12-06T12:15:58Z",
   "members": {
     ".agents/skills/minix-commit/SKILL.md#Record a MINIX contribution": {
-      "sha256": "09a5491a3e042c6c20623ab7871587154b5c9a2519c14f66c365c40044e8d05c",
+      "sha256": "0355bdac634d5f2f26ddcc9fd63ebafc1664d43ebd625f697050dd77ac330678",
       "assessment": {
-        "assessed_at": "2026-12-06T12:12:13Z",
-        "assessment": "The commit-specific instructions show the five ordered fields and explain how to preserve observations and replay in a prose body.",
+        "assessed_at": "2026-12-06T12:15:58Z",
+        "assessment": "The skill gives a concrete subject, prose observation and separate principle bullets and keeps harness specifics in the body.",
         "delivery": "not_observed",
         "evidence": [
           {
@@ -20,27 +20,27 @@
           }
         ],
         "evidence_sha256": [
-          "09a5491a3e042c6c20623ab7871587154b5c9a2519c14f66c365c40044e8d05c"
+          "0355bdac634d5f2f26ddcc9fd63ebafc1664d43ebd625f697050dd77ac330678"
         ],
         "entry_sha256": "5c14131becc1430ddf9ff4277036ffbcaef8941d363c82313fd2f85b3060cc63",
         "loads_sha256": "46f6d1b671d3df14bd097b41f5481470a596ae50826e4a90657dc2874cc21e25"
       }
     },
     ".githooks/commit-msg": {
-      "sha256": "f58ab8df48417126374a453a79010903f4304eb5494180b8d3d83c4f6ece4886",
+      "sha256": "574d81ed1235638b7307f476a738a4251beea73d6d448b14ad62a33b202077d1",
       "assessment": {
-        "assessed_at": "2026-12-06T12:12:13Z",
-        "observed_at": "2026-12-06T12:12:13Z",
-        "assessment": "The Git hook checks chapter and section agreement, a bracketed body, and every staged principle ID. Evidence quality remains a human or agent review.",
+        "assessed_at": "2026-12-06T12:15:58Z",
+        "observed_at": "2026-12-06T12:15:58Z",
+        "assessment": "The hook matches a chapter and section prefix, plain title, prose and a final list of mapped principle bullets.",
         "delivery": "observed",
-        "observation": "Disposable commits rejected missing or inconsistent fields and accepted four valid examples including multiple principles and nested brackets in prose.",
+        "observation": "The updated hook accepted a two-bullet message in the project commit and rejected an unknown principle and prose after the list in the test repository.",
         "evidence": [
           {
             "path": ".githooks/commit-msg"
           }
         ],
         "evidence_sha256": [
-          "f58ab8df48417126374a453a79010903f4304eb5494180b8d3d83c4f6ece4886"
+          "574d81ed1235638b7307f476a738a4251beea73d6d448b14ad62a33b202077d1"
         ],
         "entry_sha256": "3afcfaf53592315f80716b1ec5e55383474eac8113aacf66499e3c37081c8870",
         "loads_sha256": "46f6d1b671d3df14bd097b41f5481470a596ae50826e4a90657dc2874cc21e25"
@@ -48,7 +48,7 @@
       "check_result": {
         "command": "python3 tests/test_commit_message.py",
         "exit_status": 0,
-        "review_basis": "Self-reviewed against the bracketed skill example and the README replay command."
+        "review_basis": "Reviewed against the skill example with a plain subject title, body and final bullet list."
       }
     },
     "AGENTS.md@7. Measure engineering progress by behavior we": {
@@ -90,11 +90,11 @@
       }
     },
     "README.md#Project status": {
-      "sha256": "fc80388a741efe4eeda1dfc176d95f3c172f0394f24bba510a7d87a857ae88e5",
+      "sha256": "f72a2f9b63551a94969dc1d9f3d5c185023f92cce20f6e4653a92ea290c7d349",
       "key": "README.md@**Project status.** We’re at the design stage.",
       "assessment": {
-        "assessed_at": "2026-12-06T12:12:13Z",
-        "assessment": "The status section supplies the tooling result and a root-relative replay.",
+        "assessed_at": "2026-12-06T12:15:58Z",
+        "assessment": "The shared checkpoint reports the tested format and supplies the disposable Git test command.",
         "delivery": "not_observed",
         "evidence": [
           {
@@ -103,7 +103,7 @@
           }
         ],
         "evidence_sha256": [
-          "fc80388a741efe4eeda1dfc176d95f3c172f0394f24bba510a7d87a857ae88e5"
+          "f72a2f9b63551a94969dc1d9f3d5c185023f92cce20f6e4653a92ea290c7d349"
         ],
         "entry_sha256": "b5c73c154a07b7a293b7589332c1553735de8b7f8ddd683081d2293d1f3d0b5f",
         "loads_sha256": "46f6d1b671d3df14bd097b41f5481470a596ae50826e4a90657dc2874cc21e25"
