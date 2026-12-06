@@ -14,6 +14,13 @@
       "role": "Specifies the project contract or illustrates the behavior.",
       "name": "Each small integrated change should run `make",
       "reason": "The working agreement refers agents to the README for project goals and harness design. This is on-demand guidance: seen_only_as_read."
+    },
+    {
+      "path": "README.md",
+      "starting_at": "We practice trunk-based development.",
+      "role": "Defines the direct-to-main integration workflow.",
+      "name": "Integrate each verified increment on main",
+      "reason": "Contributors read the README when picking up shared engineering work: seen_only_as_read."
     }
   ],
   "format": 5

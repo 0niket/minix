@@ -1,5 +1,5 @@
 {
-  "description": "Each contributor owns their learning pace and local checkpoint. Contributors advance one shared OS and harness through reproducible increments whose prerequisites are in place.",
+  "description": "Each contributor owns their learning pace and local checkpoint. Contributors advance the shared OS and harness by committing and pushing small verified increments directly to main.",
   "members": [
     {
       "path": "AGENTS.md",

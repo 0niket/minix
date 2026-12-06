@@ -4,9 +4,9 @@ We’re building a small operating system from scratch to understand how a machi
 
 ## Contributing at your own pace
 
-Each contributor follows the book at their own pace and keeps their reading position in the ignored `tmp/learning.md` of their own checkout. Together we build one OS and the harness that verifies it. Use **Project status** below to pick up shared work. When a PR advances that milestone, record the section, the verified behavior, its replay command where applicable, and the next open task.
+Each contributor follows the book at their own pace and keeps their reading position in the ignored `tmp/learning.md` of their own checkout. Together we build one OS and the harness that verifies it. Use **Project status** below to pick up shared work. When a contribution advances that milestone, record the section, the verified behavior, its replay command where applicable, and the next open task.
 
-To work ahead, open a draft PR from a branch and name the book section, the behavior you expect, and its prerequisites. For example, someone studying Chapter 2 can prepare an IPC example while another learner is at §1.1. Merge the slice when its prerequisites are on `main` and a reviewer can reproduce the behavior against the shared implementation. Each learner then resumes from their own checkpoint.
+We practice trunk-based development. Work directly on `main`, pull the latest changes, and choose a small increment whose prerequisites are already present. For example, a contributor can add a Chapter 2 IPC example once the shared kernel supports the behavior, even while another learner is at §1.1. Verify the increment, commit it to `main`, and push promptly so others can build on it. If `main` advances first, integrate the new commits and rerun the relevant checks before pushing.
 
 ## Install the Principles plugin
 
