@@ -2,6 +2,20 @@
   "description": "Report observed behavior and a replay command. Identify planned capabilities and the source of the evidence.",
   "members": [
     {
+      "path": ".agents/skills/minix-commit/SKILL.md",
+      "section": "Record a MINIX contribution",
+      "role": "Tells the committing agent how to connect its observation to the book and an applied principle.",
+      "name": "Record evidence in contribution history",
+      "reason": "The root agent instructions direct agents to this skill when committing. A lookup unrelated to a commit would show seen_only_as_read."
+    },
+    {
+      "path": ".githooks/commit-msg",
+      "role": "Rejects missing or invalid contribution fields and unknown staged principle IDs.",
+      "name": "Validate contribution metadata",
+      "reason": "Git invokes the hook on commit in an enabled checkout. Reading the hook without running Git would show seen_only_as_read.",
+      "check": "python3 tests/test_commit_message.py"
+    },
+    {
       "path": "AGENTS.md",
       "starting_at": "7. Measure engineering progress by behavior we",
       "role": "States the working practice.",

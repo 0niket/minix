@@ -8,8 +8,8 @@ We’re building a small operating system from scratch to understand how a machi
 
 | Shared handoff | Latest result |
 | --- | --- |
-| Verified | The Principles audit found all 99 mapped guidance references current. |
-| Replay | Run `principles list-member-problems --short` from the repository root after [installing Principles](#install-the-principles-plugin). |
+| Verified | In a disposable Git repository the contribution hook rejected six invalid messages and accepted both a section-specific host example and a project-wide tooling example. |
+| Replay | Run `python3 tests/test_commit_message.py` from the repository root. |
 | Next open task | Assemble and boot a silent fixture in QEMU. Show that the check fails when the expected serial event is missing, then emit the event and see the check pass. See the [first harness checkpoint](#first-harness-checkpoint). |
 
 ## Contributing at your own pace
@@ -17,6 +17,12 @@ We’re building a small operating system from scratch to understand how a machi
 Each contributor follows the book at their own pace and keeps their reading position in the ignored `tmp/learning.md` of their own checkout. Together we build one OS and the harness that verifies it. Pick up shared work from [Project status](#project-status). When a commit on `main` advances the milestone, update that section in the same commit with the book section, verified behavior, replay command where applicable, and next open task.
 
 We practice trunk-based development. Work directly on `main`, pull the latest changes, and choose a small increment whose prerequisites are already present. For example, a contributor can add a Chapter 2 IPC example once the shared kernel supports the behavior, even while another learner is at §1.1. Verify the increment, commit it to `main`, and push promptly so others can build on it. If `main` advances first, integrate the new commits and rerun the relevant checks before pushing.
+
+## Recording a contribution
+
+For each new clone, enable the repository’s Git hook with `git config --local core.hooksPath .githooks`. It uses Git and Python 3. If the checkout already has custom hooks, have its existing `commit-msg` hook call `.githooks/commit-msg "$1"` and propagate a failure.
+
+Agents use the repo-local [minix-commit skill and example](.agents/skills/minix-commit/SKILL.md) before composing a commit. The Git hook checks the message automatically at commit time, including commits made from a terminal. The contributor supplies the observations and replay command. To review the history for one section, run `git log --fixed-strings --grep='Book: §2.2' --format=full`.
 
 ## Install the Principles plugin
 

@@ -1,5 +1,7 @@
 # Working agreement for this MINIX project
 
+Before creating or amending a commit, use the repository’s [minix-commit skill](.agents/skills/minix-commit/SKILL.md) to record the section served, prerequisites, harness evidence, replay and practice applied.
+
 Use the Principles plugin for work on the project’s mapped guidance. Follow the [README installation and verification steps](README.md#install-the-principles-plugin) when setting up a new agent environment.
 
 Follow *Operating Systems: Design and Implementation*, third edition, in its printed chapter and section order. Open the relevant passage in the local book under `tmp/` before teaching it. Use the README for the project goal and harness design. Read the latest session checkpoint when resuming. The starting point is §1.1 until a checkpoint records progress.
