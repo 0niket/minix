@@ -8,7 +8,7 @@ We’re building a small operating system from scratch to understand how a machi
 
 | Shared handoff | Latest result |
 | --- | --- |
-| Verified | In a disposable Git repository the contribution hook rejected six invalid messages and accepted bracketed commits for book sections and project-wide work, including a commit citing multiple principles. |
+| Verified | In a disposable Git repository the contribution hook accepted section-specific and project-wide subjects with plain titles, prose bodies and principle bullets. Invalid messages and unknown principle IDs were rejected. |
 | Replay | Run `python3 tests/test_commit_message.py` from the repository root. |
 | Next open task | Assemble and boot a silent fixture in QEMU. Show that the check fails when the expected serial event is missing, then emit the event and see the check pass. See the [first harness checkpoint](#first-harness-checkpoint). |
 

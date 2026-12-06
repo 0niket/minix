@@ -6,13 +6,13 @@ import tempfile
 import unittest
 
 ROOT = Path(__file__).resolve().parents[1]
-MESSAGE = """[Chapter 1] [§1.1] [Exercise a host file read]
+MESSAGE = """[Chapter 1] [§1.1] Exercise a host file read
 
-[Using an existing host file, the caller observed one byte.
-Replay with python3 read_one.py.]
-[learning-observable-predictions]
+Using an existing host file, the caller observed one byte.
+Replay with python3 read_one.py.
+
+- learning-observable-predictions
 """
-
 
 
 class CommitMessageTest(unittest.TestCase):
@@ -41,10 +41,11 @@ class CommitMessageTest(unittest.TestCase):
             for message, diagnostic in [
                 ("Bare subject", "subject"),
                 (MESSAGE.replace("[§1.1]", "[§2.1]"), "chapter"),
-                (MESSAGE.replace("[Exercise a host file read]", "[]"), "subject"),
-                (MESSAGE.replace(MESSAGE.split("\n\n")[1].split("\n[learning")[0], "[]"), "body"),
+                (MESSAGE.replace("Exercise a host file read", "[Exercise a host file read]"), "subject"),
+                (MESSAGE.replace(MESSAGE.split("\n\n")[1], ""), "body"),
                 (MESSAGE.replace("learning-observable-predictions", "unknown-rule"), "principle"),
-                (MESSAGE.replace("[learning-observable-predictions]", ""), "principle"),
+                (MESSAGE.replace("- learning-observable-predictions", "[learning-observable-predictions]"), "principle"),
+                (MESSAGE + "extra prose after the list", "principle"),
             ]:
                 with self.subTest(diagnostic=diagnostic, message=message):
                     result = commit(message)
@@ -53,7 +54,7 @@ class CommitMessageTest(unittest.TestCase):
             for message in [
                 MESSAGE,
                 MESSAGE.replace("[Chapter 1] [§1.1]", "[project-wide] [n/a]"),
-                MESSAGE.replace("learning-observable-predictions]", "learning-observable-predictions, engineering-test-first]"),
+                MESSAGE + "- engineering-test-first\n",
                 MESSAGE.replace("file, the caller", "file [fixture], the caller"),
             ]:
                 result = commit(message)

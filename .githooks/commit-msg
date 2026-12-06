@@ -15,26 +15,28 @@ clean = subprocess.run(["git", "stripspace", "--strip-comments"], input=raw,
                        capture_output=True, check=True).stdout
 lines = clean.decode("utf-8", "replace").splitlines()
 subject = lines[0] if lines else ""
-header = re.fullmatch(r"\[(Chapter [1-6]|project-wide)\] \[(§[1-6](?:\.[0-9]+)*|n/a)\] \[([^\[\]]+)\]", subject)
-if not header or not header[3].strip():
-    reject("Use a subject such as [Chapter 1] [§1.1] [Read one byte]")
+header = re.fullmatch(r"\[(Chapter [1-6]|project-wide)\] \[(§[1-6](?:\.[0-9]+)*|n/a)\] (\S.*)", subject)
+if not header or (header[3].startswith("[") and header[3].endswith("]")):
+    reject("Use a subject such as [Chapter 1] [§1.1] Read one byte")
 chapter, section, _ = header.groups()
 expected = "n/a" if chapter == "project-wide" else "§" + chapter.split()[1]
 if section.split(".")[0] != expected:
     reject("The section must match the chapter; use [project-wide] [n/a] for shared tooling")
 
-# Take the last bracketed field as the principle list. The body can span lines
-# and can quote text containing brackets, including an array index or trace.
-content = "\n".join(lines[1:]).strip()
-fields = re.fullmatch(r"\[(.*)\]\s+\[([^\[\]\n]*)\]", content, re.DOTALL)
-if not fields:
-    reject("Follow the subject with a bracketed body and a bracketed principle list")
-if not fields[1].strip():
-    reject("Describe the change and its evidence in the commit body")
-for item in fields[2].split(","):
-    principle = item.strip()
-    if not re.fullmatch(r"[a-z0-9]+(?:-[a-z0-9]+)*", principle):
-        reject("List mapped principle IDs separated by commas")
+if len(lines) < 2 or lines[1]:
+    reject("Separate the commit subject and body with a blank line")
+body, _, bullets = "\n".join(lines[2:]).strip().rpartition("\n\n")
+if not body.strip():
+    if bullets.startswith("- "):
+        reject("Describe the change and its evidence in the commit body")
+    reject("Follow the body with a blank line and principle bullets")
+if body.strip().startswith("[") and body.strip().endswith("]"):
+    reject("Write the commit body as plain prose")
+for bullet in bullets.splitlines():
+    match = re.fullmatch(r"- ([a-z0-9]+(?:-[a-z0-9]+)*)", bullet)
+    if not match:
+        reject("End the message with one mapped principle per bullet")
+    principle = match[1]
     path = f".principles/maps/{principle}.json"
     if subprocess.run(["git", "cat-file", "-e", f":{path}"], stderr=subprocess.DEVNULL).returncode:
         reject(f"Unknown staged principle: {principle}")
