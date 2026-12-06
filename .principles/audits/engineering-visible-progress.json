@@ -4,14 +4,14 @@
   "principle_id": "engineering-visible-progress",
   "status": "completed",
   "map_version": "9341f017e1d2dcb1eef5c37b40513520ce9b66a9cb9a2d4d3b23149d80e4ef02",
-  "base_commit": "a6f8008424b67b0c05c125a789a24dad0a76b976",
-  "audited_at": "2026-12-06T12:06:08Z",
+  "base_commit": "70ca95c0a70617fd595b1c6b1b95a0430b1a0a3a",
+  "audited_at": "2026-12-06T12:12:13Z",
   "members": {
     ".agents/skills/minix-commit/SKILL.md#Record a MINIX contribution": {
-      "sha256": "6dadef30a3cba89327252862dfacc35113972941e546290088ffdc9db1aaf6f7",
+      "sha256": "09a5491a3e042c6c20623ab7871587154b5c9a2519c14f66c365c40044e8d05c",
       "assessment": {
-        "assessed_at": "2026-12-06T12:06:08Z",
-        "assessment": "A commit-specific entrypoint keeps the evidence format out of general instructions and tells the agent to tie the practice claim to observed results.",
+        "assessed_at": "2026-12-06T12:12:13Z",
+        "assessment": "The commit-specific instructions show the five ordered fields and explain how to preserve observations and replay in a prose body.",
         "delivery": "not_observed",
         "evidence": [
           {
@@ -20,27 +20,27 @@
           }
         ],
         "evidence_sha256": [
-          "6dadef30a3cba89327252862dfacc35113972941e546290088ffdc9db1aaf6f7"
+          "09a5491a3e042c6c20623ab7871587154b5c9a2519c14f66c365c40044e8d05c"
         ],
         "entry_sha256": "5c14131becc1430ddf9ff4277036ffbcaef8941d363c82313fd2f85b3060cc63",
         "loads_sha256": "46f6d1b671d3df14bd097b41f5481470a596ae50826e4a90657dc2874cc21e25"
       }
     },
     ".githooks/commit-msg": {
-      "sha256": "d21ec9ee69d23542027b479e28e076b4e310695f550930201d6002c9c5e7ee0a",
+      "sha256": "f58ab8df48417126374a453a79010903f4304eb5494180b8d3d83c4f6ece4886",
       "assessment": {
-        "assessed_at": "2026-12-06T12:06:08Z",
-        "observed_at": "2026-12-06T12:06:08Z",
-        "assessment": "The enabled repository hook validates Git trailers and a principle present in the commit index. It leaves semantic review to the contributor.",
+        "assessed_at": "2026-12-06T12:12:13Z",
+        "observed_at": "2026-12-06T12:12:13Z",
+        "assessment": "The Git hook checks chapter and section agreement, a bracketed body, and every staged principle ID. Evidence quality remains a human or agent review.",
         "delivery": "observed",
-        "observation": "Six malformed commits failed and both section-specific and project-wide messages succeeded in disposable Git history.",
+        "observation": "Disposable commits rejected missing or inconsistent fields and accepted four valid examples including multiple principles and nested brackets in prose.",
         "evidence": [
           {
             "path": ".githooks/commit-msg"
           }
         ],
         "evidence_sha256": [
-          "d21ec9ee69d23542027b479e28e076b4e310695f550930201d6002c9c5e7ee0a"
+          "f58ab8df48417126374a453a79010903f4304eb5494180b8d3d83c4f6ece4886"
         ],
         "entry_sha256": "3afcfaf53592315f80716b1ec5e55383474eac8113aacf66499e3c37081c8870",
         "loads_sha256": "46f6d1b671d3df14bd097b41f5481470a596ae50826e4a90657dc2874cc21e25"
@@ -48,7 +48,7 @@
       "check_result": {
         "command": "python3 tests/test_commit_message.py",
         "exit_status": 0,
-        "review_basis": "Self-reviewed by the agent against the README replay and the six trailers specified in the skill."
+        "review_basis": "Self-reviewed against the bracketed skill example and the README replay command."
       }
     },
     "AGENTS.md@7. Measure engineering progress by behavior we": {
@@ -90,11 +90,11 @@
       }
     },
     "README.md#Project status": {
-      "sha256": "85913bc272b00bb8c25a1ecc73af9f33bc89b13c51bc197298f79b857d3de652",
+      "sha256": "fc80388a741efe4eeda1dfc176d95f3c172f0394f24bba510a7d87a857ae88e5",
       "key": "README.md@**Project status.** We’re at the design stage.",
       "assessment": {
-        "assessed_at": "2026-12-06T12:06:08Z",
-        "assessment": "The shared handoff records a reproducible tooling result and distinguishes the upcoming QEMU fixture.",
+        "assessed_at": "2026-12-06T12:12:13Z",
+        "assessment": "The status section supplies the tooling result and a root-relative replay.",
         "delivery": "not_observed",
         "evidence": [
           {
@@ -103,7 +103,7 @@
           }
         ],
         "evidence_sha256": [
-          "85913bc272b00bb8c25a1ecc73af9f33bc89b13c51bc197298f79b857d3de652"
+          "fc80388a741efe4eeda1dfc176d95f3c172f0394f24bba510a7d87a857ae88e5"
         ],
         "entry_sha256": "b5c73c154a07b7a293b7589332c1553735de8b7f8ddd683081d2293d1f3d0b5f",
         "loads_sha256": "46f6d1b671d3df14bd097b41f5481470a596ae50826e4a90657dc2874cc21e25"
