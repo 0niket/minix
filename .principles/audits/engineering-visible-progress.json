@@ -90,7 +90,7 @@
       }
     },
     "README.md#Project status": {
-      "sha256": "f72a2f9b63551a94969dc1d9f3d5c185023f92cce20f6e4653a92ea290c7d349",
+      "sha256": "36eb6dd1b706b43a5b172bb645e8c44e92b05b417706e2413effe7b3b4fc4604",
       "key": "README.md@**Project status.** We’re at the design stage.",
       "assessment": {
         "assessed_at": "2026-12-06T12:15:58Z",
@@ -107,7 +107,18 @@
         ],
         "entry_sha256": "b5c73c154a07b7a293b7589332c1553735de8b7f8ddd683081d2293d1f3d0b5f",
         "loads_sha256": "46f6d1b671d3df14bd097b41f5481470a596ae50826e4a90657dc2874cc21e25"
-      }
+      },
+      "acknowledgements": [
+        {
+          "from_sha256": "f72a2f9b63551a94969dc1d9f3d5c185023f92cce20f6e4653a92ea290c7d349",
+          "to_sha256": "36eb6dd1b706b43a5b172bb645e8c44e92b05b417706e2413effe7b3b4fc4604",
+          "commit": "ca9d0443c95d10852004943667939c1323be614e",
+          "reason": "Only the redundant link was removed. The milestone, result, replay and next task are identical.",
+          "acknowledged_at": "2026-12-13T10:57:55Z",
+          "deferred_findings": [],
+          "accepted_findings": []
+        }
+      ]
     }
   },
   "findings": [],

@@ -27,7 +27,7 @@
       }
     },
     "README.md@The AI partner builds this fixture alongside": {
-      "sha256": "308de5a440458ef17c862568a0fdc65219b92d372710359b9e4083f9cbfd00c1",
+      "sha256": "b8e399afb278a051a57625ba0f194e7c1b08accdc78e85913f6c926498808375",
       "assessment": {
         "assessed_at": "2026-12-05T07:01:23Z",
         "assessment": "The project contract gives the pair an on-demand reference for test first. The passage is consulted alongside the story.",
@@ -43,7 +43,18 @@
         ],
         "entry_sha256": "e87b6f60cd03365237c61c28c89667f8ac39e2c8da0e8dba96651a2d51343f3a",
         "loads_sha256": "46f6d1b671d3df14bd097b41f5481470a596ae50826e4a90657dc2874cc21e25"
-      }
+      },
+      "acknowledgements": [
+        {
+          "from_sha256": "308de5a440458ef17c862568a0fdc65219b92d372710359b9e4083f9cbfd00c1",
+          "to_sha256": "b8e399afb278a051a57625ba0f194e7c1b08accdc78e85913f6c926498808375",
+          "commit": "ca9d0443c95d10852004943667939c1323be614e",
+          "reason": "The fixture still boots through the build path and must fail silently before the expected serial event makes the same check pass.",
+          "acknowledged_at": "2026-12-13T10:57:55Z",
+          "deferred_findings": [],
+          "accepted_findings": []
+        }
+      ]
     }
   },
   "findings": [],
