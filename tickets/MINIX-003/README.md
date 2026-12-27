@@ -4,4 +4,4 @@ Apply one shared commit rule to both agents. See the [ticket](ticket.md) and [ev
 
 ## Status and next step
 
-Verify the mapped guidance against the resulting commits.
+Verified in the staging clone. Use this cadence for subsequent tickets.

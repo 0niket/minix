@@ -19,12 +19,12 @@ code{font-size:.9em;overflow-wrap:anywhere;background:#e5ebec;padding:.12em .3em
 body{overflow-wrap:anywhere}
 </style>
 <header><small>MINIX / DEVELOPMENT EVIDENCE</small><h1>MINIX-003 — Commit meaningful increments frequently</h1>
-<strong>In progress</strong><p>Next step — Verify the guidance and commit history.</p></header>
+<strong>Verified in the staging clone</strong><p>Next step — Apply the rule during the next scoped ticket.</p></header>
 <main><section>
 <article><h2>Before</h2>Small releases were encouraged without a specific commit cadence.</article>
-<article><h2>After</h2>Verification pending.</article>
+<article><h2>After</h2>Each verified outcome gets a prompt commit. Multiple commits within five minutes are encouraged when independent outcomes are ready.</article>
 </section>
-<h2>Proofs and evidence</h2><p>Review both agent entry points and inspect the resulting Git history.</p>
+<h2>Proofs and evidence</h2><p>The staging clone recorded b331e35 at 20:54:01 and 076bec9 at 20:54:46 on 2026-12-27 (+0530). The first commit applies the rule and the second records the audit of the committed revision. The gap was 45 seconds. Both passed the contribution hook.</p><p>All 12 host tests passed and three ticket workspaces validated. The audit found all five mapped passages current. The shared checkout restricts writes to Git metadata and the commit skill. The rule lives in AGENTS.md with pointers from CLAUDE.md and README.md.</p><p><code>git log -2 --format=&quot;%h %ci %s&quot; 076bec9</code></p><p><code>principles list-member-problems engineering-small-increments --short</code></p><p><code>python3 -B -m unittest discover -s tests</code></p>
 <h2>User story</h2><p>As a contributor, I want a verified checkpoint for each coherent change so I can review or revert it independently.</p><p>Who benefits — The learner and contributors following the OS build.</p><p>Intended impact — Small changes are easier to understand, isolate and undo.</p><p>Learning goal — Recognize when a change is useful and testable on its own.</p>
 <h2>BDD scenarios</h2><p>• Given two independently verified improvements in five minutes, when each is ready, then commit each immediately.</p><p>• Given one change that takes longer, when five minutes pass, then keep it coherent and verify it before committing.</p><p>Acceptance criteria — Both agents follow the same guidance without imposing a time quota.</p>
 <h2>Success criteria</h2><p>• Map the rule to the existing small increments principle.</p><p>• Demonstrate focused commits with verification evidence.</p>
