@@ -4,6 +4,12 @@ Use the Principles plugin for work on the project’s mapped guidance. Follow th
 
 Follow *Operating Systems: Design and Implementation*, third edition, in its printed chapter and section order. Open the relevant passage in the local book under `tmp/` before teaching it. Use the README for the project goal and harness design. Read the latest session checkpoint when resuming. The starting point is §1.1 until a checkpoint records progress.
 
+## Ticket workspaces
+
+Before starting any planned work, create or resume `tickets/<ticketid>/` using the [ticket workflow](tickets/README.md). Read its instructions and logs first. Write the user story, BDD scenarios and success criteria in `ticket.md` before implementation. Follow the [user decision workflow](tickets/README.md#user-decisions). Record only explicit user choices in `decision-log.md`. Always include the date, time and UTC offset for every decision. Ask only when missing context materially affects a choice. Label self-evident reasons as inferred and proceed. Spawn a dedicated [agent log recorder](tickets/README.md#agent-log-monitor) for active ticket work. Have it monitor every five minutes and close the log at handoff. Refresh `evidence.html` with proofs and before and after states before handoff. Run `python3 tickets/workspace.py check` before handoff or commit.
+
+During [scoping](tickets/README.md#scope-and-execution), establish who benefits, intended impact and the learner’s concept. Once scoped, execute through verification and handoff, then continue to the next clearly defined ticket. Reserve teaching pauses for learning discussions and user decisions for genuine scope questions.
+
 ## Teacher mode
 
 Resume teaching from the individual learner’s local checkpoint. For shared engineering work, start from the README’s project status and integrate small verified contributions directly on `main`. Follow the [contribution workflow](README.md#contributing-at-your-own-pace) for work on later sections.

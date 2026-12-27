@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MINIX-002 — First x86 boot fixture</title>
+<style>
+*{box-sizing:border-box}
+body{margin:auto;max-width:960px;padding:5%;background:#f7f8f5;color:#18313a;font:17px/1.55 system-ui,sans-serif}
+header{border-top:5px solid #11695c;padding-top:1rem}
+small{letter-spacing:.13em;font-weight:700;color:#11695c}
+h1{font-size:clamp(1.7rem,4vw,2.7rem);line-height:1.15;margin:.6em 0}
+h2{font-size:1.2rem;margin:1.5em 0 .5em}
+p{margin:.55em 0}
+strong{color:#125848}
+section{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,290px),1fr));gap:1rem}
+article{padding:1rem 1.3rem;background:white;border:1px solid #cddad7;border-radius:8px}
+article:last-child{background:#e4f3eb}
+article h2{margin:0}
+code{font-size:.9em;overflow-wrap:anywhere;background:#e5ebec;padding:.12em .3em}
+body{overflow-wrap:anywhere}
+</style>
+<header><small>MINIX / DEVELOPMENT EVIDENCE</small><h1>MINIX-002 — First x86 boot fixture</h1>
+<strong>Paused · host check passed</strong><p>Next step — Build the raw image and verify the silent guest times out in QEMU before adding serial output.</p></header>
+<main><section>
+<article><h2>Before</h2>The silent assembly source had no recorded build result.</article>
+<article><h2>After</h2>The assembled section has the expected size and signature. The code halts without emitting serial output. Boot behavior remains untested.</article>
+</section>
+<h2>Proofs and evidence</h2><p>2026-12-27 · Host assembly passed. The object is elf32-i386. Its .text section measures 0x200 bytes (512 decimal). The last two bytes at offsets 510 and 511 are 55 aa.</p><p>Replay from the repository root</p><p><code>mkdir -p tmp/boot</code></p><p><code>clang -target i386-none-elf -Werror -c tickets/MINIX-002/experiments/start.S -o tmp/boot/start.o</code></p><p><code>objdump -h tmp/boot/start.o</code></p><p><code>objdump -s -j .text tmp/boot/start.o | tail -1</code></p><p>Guest proof remains open. QEMU was unavailable locally. No raw disk image, boot trace or deadline result has been verified.</p>
+<h2>User story</h2><p>As an OS learner, I want to observe our own code running in QEMU so I can distinguish a successful build from a successful boot.</p><p>Who benefits — The learner building the OS and contributors changing its boot code.</p><p>Intended impact — A boot regression becomes visible even when the assembler succeeds.</p><p>Learning goal — Explain why a valid boot signature alone cannot prove the CPU ran our code.</p>
+<h2>BDD scenarios</h2><p>• Given a silent guest, when the serial deadline expires, then the harness reports the missing event.</p><p>• Given a guest that emits the expected event, when the same check runs, then it passes and saves the trace.</p><p>Acceptance criteria — The same guest check detects silence and accepts the expected serial event.</p>
+<h2>Success criteria</h2><p>• Validate the sector size and BIOS signature.</p><p>• Demonstrate the expected failure and subsequent success with a bounded guest test.</p><p>• Preserve the image identity, serial trace and replay command for each run.</p>
+</main></html>

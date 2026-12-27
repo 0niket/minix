@@ -1,0 +1,61 @@
+{
+  "description": "Scope tickets around impact and learning. Preserve user decisions and delegate agent choices, context, events, hooks and improvements to a recorder with five-minute monitoring. Execute scoped tickets and show standalone HTML evidence.",
+  "members": [
+    {
+      "path": "AGENTS.md",
+      "section": "Ticket workspaces",
+      "role": "Requires opening or resuming a ticket before work and checking the handoff.",
+      "name": "Open the ticket first",
+      "reason": "Root agent instructions apply to every planned contribution."
+    },
+    {
+      "path": "CLAUDE.md",
+      "starting_at": "Before planned work",
+      "role": "Directs Claude to local instructions and ticket history.",
+      "name": "Resume in Claude",
+      "reason": "Claude loads the root instructions at startup."
+    },
+    {
+      "path": "README.md",
+      "section": "Ticket workspaces",
+      "role": "Routes planned work to the ticket workflow.",
+      "name": "Contributor entry point",
+      "reason": "Contributors consult the README before selecting work."
+    },
+    {
+      "path": "tests/test_monitor.py",
+      "role": "Exercises five-minute timing, thread isolation and usage counters.",
+      "name": "Monitor checks",
+      "reason": "The ticket test suite covers the logging monitor.",
+      "check": "python3 -B -m unittest discover -s tests -p test_monitor.py"
+    },
+    {
+      "path": "tests/test_tickets.py",
+      "role": "Checks workspace creation, preservation, report freshness, decision dates, times, UTC offsets and rationale or question fields.",
+      "name": "Workspace regression tests",
+      "reason": "The ticket guide names this test for workflow changes.",
+      "check": "python3 tests/test_tickets.py"
+    },
+    {
+      "path": "tickets/README.md",
+      "role": "Defines the story, scenarios, user rationale questions, separate agent history and HTML evidence requirements.",
+      "name": "Workspace contract",
+      "reason": "Both agent entry points link to this workflow."
+    },
+    {
+      "path": "tickets/monitor.py",
+      "role": "Records five-minute snapshots and separates per-request token input from cumulative usage.",
+      "name": "Active ticket monitor",
+      "reason": "The logging subagent runs the monitor for each active ticket.",
+      "check": "python3 -B -m unittest discover -s tests -p test_monitor.py"
+    },
+    {
+      "path": "tickets/workspace.py",
+      "role": "Creates the ticket specification, renders standalone evidence and rejects stale reports or incomplete workspaces.",
+      "name": "Workspace creation and validation",
+      "reason": "The ticket workflow invokes this command before handoff.",
+      "check": "python3 tickets/workspace.py check"
+    }
+  ],
+  "format": 5
+}

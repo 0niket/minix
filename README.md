@@ -12,6 +12,10 @@ We’re building a small operating system from scratch to understand how a machi
 | Replay | Run `python3 tests/test_commit_message.py` from the repository root. |
 | Next open task | Assemble and boot a silent fixture in QEMU. Show that the check fails when the expected serial event is missing, then emit the event and see the check pass. |
 
+## Ticket workspaces
+
+Start every planned contribution in a [ticket workspace](tickets/README.md). Open or resume it before research, experiments or implementation, and keep its specification, user decisions, agent log and standalone HTML evidence current.
+
 ## Contributing at your own pace
 
 Each contributor follows the book at their own pace and keeps their reading position in the ignored `tmp/learning.md` of their own checkout. Together we build one OS and the harness that verifies it. Pick up shared work from [Project status](#project-status). When a commit on `main` advances the milestone, update that section in the same commit with the book section, verified behavior, replay command where applicable, and next open task.

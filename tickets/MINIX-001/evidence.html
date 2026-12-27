@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MINIX-001 — Ticket workspaces</title>
+<style>
+*{box-sizing:border-box}
+body{margin:auto;max-width:960px;padding:5%;background:#f7f8f5;color:#18313a;font:17px/1.55 system-ui,sans-serif}
+header{border-top:5px solid #11695c;padding-top:1rem}
+small{letter-spacing:.13em;font-weight:700;color:#11695c}
+h1{font-size:clamp(1.7rem,4vw,2.7rem);line-height:1.15;margin:.6em 0}
+h2{font-size:1.2rem;margin:1.5em 0 .5em}
+p{margin:.55em 0}
+strong{color:#125848}
+section{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,290px),1fr));gap:1rem}
+article{padding:1rem 1.3rem;background:white;border:1px solid #cddad7;border-radius:8px}
+article:last-child{background:#e4f3eb}
+article h2{margin:0}
+code{font-size:.9em;overflow-wrap:anywhere;background:#e5ebec;padding:.12em .3em}
+body{overflow-wrap:anywhere}
+</style>
+<header><small>MINIX / DEVELOPMENT EVIDENCE</small><h1>MINIX-001 — Ticket workspaces</h1>
+<strong>Locally verified · integration pending</strong><p>Next step — Commit and audit the workflow when Git access is available.</p></header>
+<main><section>
+<article><h2>Before</h2>Five files captured scope and history. No structured BDD or standalone report was required.</article>
+<article><h2>After</h2>Each ticket now has a structured specification and a readable report. Validation detects stale reports and incomplete decision entries.</article>
+</section>
+<h2>Proofs and evidence</h2><p>2026-12-27 · Local checks passed. The first tests reproduced two gaps. New tickets lacked the specification and report, and a malformed specification passed validation. A further test showed that a confirmed choice without a reason also passed.</p><p><code>python3 -B -m unittest discover -s tests</code></p><p>Observed result — 12 tests passed. The suite covers workspace creation, preservation, missing files, invalid IDs, malformed specifications, stale reports, date and time validation, decision fields the contribution hook and the agent monitor. A simulated clock exercised two five-minute intervals. Synthetic usage events verified separation of last input and cumulative tokens.</p><p><code>python3 tickets/workspace.py check</code></p><p>Observed result — Checked 2 ticket workspaces. MINIX-001 and MINIX-002 have all seven required files and current HTML reports.</p><p>Manual review — Both root agent files route work through the ticket guide. A dedicated recorder started the monitor. No matching usage feed was available in this session. Live token counts remain unverified. Implementation choices moved to the agent logs. Five earlier decisions have stated reasons. Their original times were unavailable, so they carry an explicitly labeled migration timestamp. The new timestamp requirement is in effect. Both agents have instructions to proceed across scoped tickets. A multi-ticket execution run has yet to be observed.</p><p>Integration remains open. The checkout denied Git index writes, and the formal Principles audit requires a commit.</p>
+<h2>User story</h2><p>As a contributor, I want one place to see what changed, why and how it was verified so I can resume work without reconstructing a conversation.</p><p>Who benefits — The learner and agents working across sessions.</p><p>Intended impact — The learner can assess each feature’s value up front. Agents can continue across scoped tickets without routine interruptions.</p><p>Learning goal — Explain how a user need translates into observable behavior and proof.</p>
+<h2>BDD scenarios</h2><p>• Given a new ID, when I create a ticket, then I get the plan, instructions, logs and an HTML report.</p><p>• Given an existing ID, when I try to reuse it, then the original files remain untouched.</p><p>• Given a changed plan, when I check the workspace, then a stale report fails validation.</p><p>• Given two clearly scoped tickets, when the first is verified and handed off, then the agent starts the next without a routine approval request.</p><p>• Given a material choice that genuinely needs explanation, when the agent records it, then the agent asks why and keeps the rationale pending.</p><p>• Given an active ticket, when five minutes pass, then a monitor records a timestamped snapshot in the dedicated subagent’s log.</p><p>Acceptance criteria — A contributor can open a ticket, find the intended impact and verify progress from its HTML alone.</p>
+<h2>Success criteria</h2><p>• Both agents open the ticket before work and use a shared set of instructions.</p><p>• Every ticket has a structured specification and a standalone, current report.</p><p>• Validation flags incomplete files and stale evidence without requiring a guest build.</p><p>• Every decision heading includes a valid date, time and UTC offset.</p><p>• User decisions are separate from agent choices. Confirmed entries include the user’s rationale. Pending entries include the question asked.</p><p>• A logging subagent records agent decisions, context metrics and sources, events and hooks, and suggested harness improvements.</p>
+</main></html>
