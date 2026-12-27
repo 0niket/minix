@@ -1,4 +1,20 @@
-sandbox_mode = "workspace-write"
+default_permissions = "minix"
+approval_policy = "on-request"
 
-[sandbox_workspace_write]
-network_access = true
+[features]
+network_proxy = true
+
+[permissions.minix]
+extends = ":workspace"
+
+[permissions.minix.filesystem.":workspace_roots"]
+".git" = "write"
+".agents" = "write"
+
+[permissions.minix.network]
+enabled = true
+
+[permissions.minix.network.domains]
+"github.com" = "allow"
+"api.github.com" = "allow"
+"objects.githubusercontent.com" = "allow"
