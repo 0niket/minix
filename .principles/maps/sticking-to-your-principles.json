@@ -1,0 +1,16 @@
+{
+  "description": "Every other principle stays held: each place that carries one is mapped, a change to any of them is judged against the rest before work goes on, and each member is in context when its work is in hand and out of it otherwise, so usable context stays as large as it can, harness drift and debt stay visible, and an agent can be trusted with longer, wider unsupervised work.",
+  "members": [
+    {
+      "path": "AGENTS.md",
+      "section": "Stick to your principles",
+      "role": "States the practice of keeping every principle held, in every session",
+      "name": "Check mapped guidance",
+      "reason": "Both Codex and Claude load this file, including in sessions without plugin hooks."
+    }
+  ],
+  "activation": {
+    "when": "always"
+  },
+  "format": 5
+}

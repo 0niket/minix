@@ -4,6 +4,12 @@ Use the Principles plugin for work on the project’s mapped guidance. Follow th
 
 Follow *Operating Systems: Design and Implementation*, third edition, in its printed chapter and section order. Open the relevant passage in the local book under `tmp/` before teaching it. Use the README for the project goal and harness design. Read the latest session checkpoint when resuming. The starting point is §1.1 until a checkpoint records progress.
 
+## Stick to your principles
+
+Where you can run `principles` and none of its hooks is wired, even in a checkout, run `principles list-member-problems --short` at session start, after a compaction and after each commit to a mapped file, and act on what it reports.
+
+Without hooks, the agent runs this check manually. See the [README installation guide](README.md#install-the-principles-plugin) for Principles, the tool that tracks changes to project guidance.
+
 ## Ticket workspaces
 
 Before starting any planned work, create or resume `tickets/<ticketid>/` using the [ticket workflow](tickets/README.md). Read its instructions and logs first. Write the user story, BDD scenarios and success criteria in `ticket.md` before implementation. Follow the [user decision workflow](tickets/README.md#user-decisions). Record only explicit user choices in `decision-log.md`. Always include the date, time and UTC offset for every decision. Ask only when missing context materially affects a choice. Label self-evident reasons as inferred and proceed. Spawn a dedicated [agent log recorder](tickets/README.md#agent-log-monitor) for active ticket work. Have it monitor every five minutes and close the log at handoff. Refresh `evidence.html` with proofs and before and after states before handoff. Run `python3 tickets/workspace.py check` before handoff or commit.
