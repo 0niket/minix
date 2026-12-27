@@ -102,6 +102,8 @@ Resolve disputed assumptions with small experiments. Keep scaffolding only while
 
 ## Recording a contribution
 
+Commit each meaningful increment as soon as its checks pass. Keep one independently reviewable outcome per commit, together with the tests and guidance it needs. During active development aim for multiple commits within five minutes whenever distinct changes are ready. If a change takes longer, finish and verify it. Never split a coherent change, commit broken work or create empty commits to meet the target.
+
 In a new clone, enable the Git and Python 3 commit hook with `git config --local core.hooksPath .githooks`. If the checkout already uses custom hooks, have its existing `commit-msg` hook call `.githooks/commit-msg "$1"` and propagate its failure status.
 
 Before creating or amending a commit, use the [minix-commit skill and example](.agents/skills/minix-commit/SKILL.md). Supply the observed result and replay command. Git runs the hook when an agent or a contributor commits from the terminal. To find contributions for a book section, run `git log --fixed-strings --grep='[Chapter 2] [§2.2]' --format=full`.

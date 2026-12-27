@@ -22,6 +22,10 @@ Each contributor follows the book at their own pace and keeps their reading posi
 
 We practice trunk-based development. Work directly on `main`, pull the latest changes, and choose a small increment whose prerequisites are already present. For example, a contributor can add a Chapter 2 IPC example once the shared kernel supports the behavior, even while another learner is at §1.1. Verify the increment, commit it to `main`, and push promptly so others can build on it. If `main` advances first, integrate the new commits and rerun the relevant checks before pushing.
 
+## Commit cadence
+
+Follow the [commit cadence](AGENTS.md#recording-a-contribution). Commit each independently useful change as soon as its checks pass. Aim for multiple meaningful commits within five minutes when the work permits.
+
 ## Install the Principles plugin
 
 This repository uses Principles to maintain its learning and engineering maps in `.principles/`. Install the plugin once in the agent client you use. It requires Ruby 3.4.2 or later in the 3.4 series. If Ruby is missing, the plugin’s `setup-ruby` skill can help. [Public Principles repository and installation guide](https://github.com/realfastAI/principles#install)
