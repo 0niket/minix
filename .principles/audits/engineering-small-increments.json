@@ -3,15 +3,15 @@
   "format_first_release": "0.0.4",
   "principle_id": "engineering-small-increments",
   "status": "completed",
-  "map_version": "6ea17e5d4cc61395c0a387f7911d7444a5cdb78746649654c9f4e368b0643b75",
-  "base_commit": "61f0383683162a8dc7080106aef50cfb100947a7",
-  "audited_at": "2026-12-05T07:01:22Z",
+  "map_version": "d84b19251ff842149d055001eb6c9f8bb1fb04aa061e36b25ad114c3f2e7bfad",
+  "base_commit": "b331e352965388b27c94ea6443b319b0c949b029",
+  "audited_at": "2026-12-27T15:24:35Z",
   "members": {
     "AGENTS.md@3. Release small working increments frequently.": {
       "sha256": "39b3b3cb4ee5e55bff641f2bb04235d606e224d88a14ee19618dffbf22cf4a00",
       "assessment": {
-        "assessed_at": "2026-12-05T07:01:22Z",
-        "assessment": "The project working agreement gives the agent an actionable instruction for small increments. The passage earns its place in the shared session instructions.",
+        "assessed_at": "2026-12-27T15:24:35Z",
+        "assessment": "The one-line Agile principle makes frequent delivery the default at negligible reading cost.",
         "delivery": "not_observed",
         "evidence": [
           {
@@ -26,11 +26,30 @@
         "loads_sha256": "46f6d1b671d3df14bd097b41f5481470a596ae50826e4a90657dc2874cc21e25"
       }
     },
+    "AGENTS.md@Commit each meaningful increment": {
+      "sha256": "6bbb68939896ecb9f7956b1820fbcea3d11e493836255c16646b2d51d6c36be3",
+      "assessment": {
+        "assessed_at": "2026-12-27T15:24:35Z",
+        "assessment": "This paragraph earns its place beside commit instructions because it defines a reviewable outcome and prevents the time target from encouraging empty or broken commits.",
+        "delivery": "not_observed",
+        "evidence": [
+          {
+            "path": "AGENTS.md",
+            "starting_at": "Commit each meaningful increment"
+          }
+        ],
+        "evidence_sha256": [
+          "6bbb68939896ecb9f7956b1820fbcea3d11e493836255c16646b2d51d6c36be3"
+        ],
+        "entry_sha256": "abd6fb9d89ee66444de663c78a155397f41ea4461f246f681e566e85d900eab6",
+        "loads_sha256": "46f6d1b671d3df14bd097b41f5481470a596ae50826e4a90657dc2874cc21e25"
+      }
+    },
     "AGENTS.md@| Flow, baby steps | Keep one": {
       "sha256": "15bcb49074b24b2e8b9c6f447444ff8c20fad57c373530a9b20987021e568f16",
       "assessment": {
-        "assessed_at": "2026-12-05T07:01:22Z",
-        "assessment": "The project working agreement gives the agent an actionable instruction for small increments. The passage earns its place in the shared session instructions.",
+        "assessed_at": "2026-12-27T15:24:35Z",
+        "assessment": "The short XP row reinforces the working checkpoint as the unit of progress without repeating the timing guidance.",
         "delivery": "not_observed",
         "evidence": [
           {
@@ -44,8 +63,46 @@
         "entry_sha256": "44fc0aaa2d3aaa218864350ebe66d774bcd30cf6a05a73aa33cfa074b911dea5",
         "loads_sha256": "46f6d1b671d3df14bd097b41f5481470a596ae50826e4a90657dc2874cc21e25"
       }
+    },
+    "CLAUDE.md@Follow the [shared commit cadence]": {
+      "sha256": "0aeb0625e9ddd8895506f5a6162f95930ede3c0b27a9e6d6c815b6b30f4b75b3",
+      "assessment": {
+        "assessed_at": "2026-12-27T15:24:35Z",
+        "assessment": "A short pointer in Claude’s entry point supplies the cadence and delegates exceptions to the shared agreement. Claude execution was not observed.",
+        "delivery": "not_observed",
+        "evidence": [
+          {
+            "path": "CLAUDE.md",
+            "starting_at": "Follow the [shared commit cadence]"
+          }
+        ],
+        "evidence_sha256": [
+          "0aeb0625e9ddd8895506f5a6162f95930ede3c0b27a9e6d6c815b6b30f4b75b3"
+        ],
+        "entry_sha256": "7437580cf414e8a9fa56715e3e3d8e148284c358068c9a30fa93d2241be17049",
+        "loads_sha256": "99d9583b47e7a048e2a0cd1b087904ee43e55dadf0683169c318e280d969be57"
+      }
+    },
+    "README.md#Commit cadence": {
+      "sha256": "2cb7d9d075010ad5a50e5e3d46d0559c901f0c635e328a971c93de87866d07bf",
+      "assessment": {
+        "assessed_at": "2026-12-27T15:24:35Z",
+        "assessment": "The short contribution section lets human contributors find the same guidance without loading additional instructions at startup.",
+        "delivery": "not_observed",
+        "evidence": [
+          {
+            "path": "README.md",
+            "heading": "Commit cadence"
+          }
+        ],
+        "evidence_sha256": [
+          "2cb7d9d075010ad5a50e5e3d46d0559c901f0c635e328a971c93de87866d07bf"
+        ],
+        "entry_sha256": "312ffefe45acd87a5c600138f5313239c78eca5d849297ac4e53405db2a21daa",
+        "loads_sha256": "46f6d1b671d3df14bd097b41f5481470a596ae50826e4a90657dc2874cc21e25"
+      }
     }
   },
   "findings": [],
-  "judged_against": "83603326668dc1d1bc2a7a070a003d844a0f8caf74609e4cafbda96eee8eea4c"
+  "judged_against": "43f7be2cd8d791169e17ca4adcdbd4772bff577883890421786463939a57fcb1"
 }
