@@ -4,7 +4,7 @@
 
 The monitor separates lead and recorder measurements, reports available source evidence and flags large prompts. The five-minute cadence, ticket lock and append-only lifecycle remain in place.
 
-Local regression and mock-provider checks passed on Linux. Verification against two live Codex threads remains open. Publication requires explicit approval.
+Local regression and mock-provider checks passed on Linux. Two live Debian runs confirmed recorder isolation across lead compaction. See the evidence for the observed counters and replay procedure.
 
 ## Protocol evidence
 

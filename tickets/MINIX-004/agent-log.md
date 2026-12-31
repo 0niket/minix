@@ -52,3 +52,28 @@ Context contributors: The lead read Codex and file guidance, project instruction
 ### Handoff addendum
 
 - 2026-12-31 07:48:17 +0530 — Lead reproduced the managed terminal issue. A dedicated `os.forkpty` subprocess regression sent terminal Ctrl-C and verified one Stopped snapshot and exit 0. All 26 tests passed and four workspaces validated. Use direct SIGINT in the managed terminal. No publication.
+
+### Monitor snapshots
+
+- 2026-12-31 08:15:35 +0530 — Started · file bytes only: AGENTS.md 14133, tickets/MINIX-004/AGENTS.md 173, tickets/MINIX-004/ticket.md 3914, tickets/MINIX-004/agent-log.md 5771
+  - current · model unavailable · No matching usage feed · prompt/window unavailable · occupied context unavailable · exact remaining unavailable · sources unavailable
+  - recorder · separate measurements unavailable
+
+### Live verification
+
+- 2026-12-31 08:15:40 +0530 — Recorder resumed the monitor after the lead reported approval to push. Lead is testing compaction on disposable Debian threads. This recording session still has no matching usage feed. Test threads will be reported separately.
+
+### Monitor snapshots
+
+- 2026-12-31 08:15:52 +0530 — Started · file bytes only: AGENTS.md 14133, tickets/MINIX-004/AGENTS.md 173, tickets/MINIX-004/ticket.md 3914, tickets/MINIX-004/agent-log.md 6482
+  - current · model unavailable · No matching usage feed · prompt/window unavailable · occupied context unavailable · exact remaining unavailable · sources unavailable
+  - recorder · separate measurements unavailable
+
+- 2026-12-31 08:15:57 +0530 — Recorder found that separate terminal commands use isolated process namespaces. Managed Ctrl-C again ended the first session without a stop snapshot. Restarted at 08:15:52 +0530 with a parent process in the same terminal for direct SIGINT delivery.
+- 2026-12-31 08:16:56 +0530 — Stopped · file bytes only: AGENTS.md 14133, tickets/MINIX-004/AGENTS.md 173, tickets/MINIX-004/ticket.md 3914, tickets/MINIX-004/agent-log.md 7192
+  - current · model unavailable · No matching usage feed · prompt/window unavailable · occupied context unavailable · exact remaining unavailable · sources unavailable
+  - recorder · separate measurements unavailable
+
+- 2026-12-31 08:17:01 +0530 — Lead reported two live tests on disposable Debian threads. Notifications and rollouts both showed the recorder unchanged across lead compaction and a subsequent lead turn. The first run disproved the assumption that input must shrink. On repeat, lead input rose from 20,257 to 21,513 tokens. Recorder input held at 15,666 tokens, cumulative usage at 15,671 and window at 258,400. Test thread results are separate from this recording session.
+
+- 2026-12-31 08:17:02 +0530 — Recorder verified direct SIGINT wrote Stopped at 08:16:56 +0530 and exited 0. Lead reported HTTP 403 on GitHub integration create_tree and create_blob. Publication remains pending with the lead.

@@ -79,7 +79,7 @@ python3 -B tickets/monitor.py MINIX-004 --once --thread alpha --recorder-thread 
 python3 -B tickets/monitor.py MINIX-004 --once --thread alpha --recorder-thread beta --feed tests/fixtures/monitor/shared.jsonl --recorder-feed tests/fixtures/monitor/rollout-2026-12-27T21-04-49-beta.jsonl
 ```
 
-The synthetic replays show 11.2% for the lead and 85% or 70% for the recorder. Run previews while the ticket lock is free. For a separate local integration check with the Codex CLI installed, run `python3 -B tickets/MINIX-004/probe.py`. It uses an isolated temporary home and a loopback mock provider. Live verification still requires two genuine host threads. Compare each preview with its own latest usage event, then check the next sample after compaction without copying the feed into evidence.
+The synthetic replays show 11.2% for the lead and 85% or 70% for the recorder. Run previews while the ticket lock is free. For a separate local integration check with the Codex CLI installed, run `python3 -B tickets/MINIX-004/probe.py`. It uses an isolated temporary home and a loopback mock provider. For live verification, use two genuine host threads. Compare each preview with its own latest usage event, then check the next sample after compaction without copying the feed into evidence.
 
 ## Development evidence
 
