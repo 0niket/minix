@@ -8,4 +8,4 @@ Boot a single sector in QEMU and observe its serial output.
 
 ## Status and next step
 
-Paused. Resume by building a raw image from the assembled silent sector. Guest execution remains unverified.
+Complete. Run `python3 tests/test_boot.py -v` on Linux with GNU binutils and qemu-system-i386. The silent control hit the three-second deadline. The emitting fixture sent `MINIX-002 BOOT`. Next, connect the regression to the planned make check target.

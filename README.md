@@ -4,13 +4,13 @@ We’re building a small operating system from scratch to understand how a machi
 
 ## Project status
 
-**Current milestone on `main` — build the first boot fixture.** The OS is at the design stage. The reading starts at §1.1, *What Is an Operating System?* Each contributor tracks their own reading position locally.
+**Current milestone on `main` — first boot fixture verified.** The OS is at the design stage. The reading starts at §1.1, *What Is an Operating System?* Each contributor tracks their own reading position locally.
 
 | Shared handoff | Latest result |
 | --- | --- |
-| Verified | In a disposable Git repository the contribution hook accepted section-specific and project-wide subjects with plain titles, prose bodies and principle bullets. Invalid messages and unknown principle IDs were rejected. |
-| Replay | Run `python3 tests/test_commit_message.py` from the repository root. |
-| Next open task | Assemble and boot a silent fixture in QEMU. Show that the check fails when the expected serial event is missing, then emit the event and see the check pass. |
+| Verified | [MINIX-002](tickets/MINIX-002/README.md) booted a 512-byte teaching fixture in QEMU. The silent control timed out and the emitting variant sent `MINIX-002 BOOT` over COM1. |
+| Replay | Run `python3 tests/test_boot.py -v` with GNU binutils and qemu-system-i386. Inspect `tmp/boot/{silent,event}/` for images, serial logs and results. |
+| Next open task | Connect the boot regression to the planned `make check` entry point. |
 
 ## Ticket workspaces
 
