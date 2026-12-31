@@ -51,6 +51,36 @@ The monitor appends a timestamped snapshot at startup, every 300 seconds and on 
 
 The monitor looks for the current Codex thread's local rollout. A host can instead supply a JSONL feed of `thread/tokenUsage/updated` notifications via `--feed PATH --thread ID`. Use the lead's thread ID for lead metrics and label separate recorder observations. Report only matching counters. Last request input is a snapshot of the prompt size. Cumulative usage across calls can exceed the window. Neither tells us exact remaining capacity. Mark unavailable counts explicitly and keep raw feeds out of version control. The monitor records counters and file sizes. The recorder supplies the interpretation, decisions and observed hook results.
 
+### Sampling two agents
+
+Use explicit IDs supplied by the host. In a recorder terminal, `CODEX_THREAD_ID` can belong to the recorder. Without `--thread` the first observation is labelled `current`. Without a distinct recorder ID the monitor marks separate measurements unavailable. A shared session ID, parent ID, model, working directory or recent file time cannot identify the recorder.
+
+```sh
+python3 tickets/monitor.py MINIX-004 --thread "$LEAD_ID" --recorder-thread "$RECORDER_ID"
+python3 tickets/monitor.py MINIX-004 --thread "$LEAD_ID" --recorder-thread "$RECORDER_ID" --feed tmp/notifications.jsonl
+```
+
+With no feed, each sample looks for one matching `$CODEX_HOME/sessions/YYYY/MM/DD/rollout-<timestamp>-<id>.jsonl` (default home `~/.codex`). Ambiguous matches are unavailable. A rollout requires the filename match and any `session_meta.id` must agree. For separate files, supply both `--feed PATH` and `--recorder-feed PATH`. Otherwise both IDs use the same notification feed when supplied. The monitor reads existing JSONL files. It does not subscribe to the app server. Keep real inputs private under ignored `tmp/` or outside the checkout.
+
+### Reading a snapshot
+
+- Each sample rescans the feed in append order. The last matching valid input wins. Malformed records and null token events are skipped. An unchanged sample can repeat indefinitely. A recognized compaction clears prior counters and item counts until new evidence arrives. A missing window stays unavailable.
+- App-server `thread/tokenUsage/updated` supplies `params.threadId` and `tokenUsage` with `modelContextWindow`, `last.inputTokens` and `total.totalTokens`. Rollout `event_msg` / `token_count` uses `payload.info.model_context_window`, `last_token_usage.input_tokens` and `total_token_usage.total_tokens`. Cumulative usage can exceed the window. Cached input and reasoning output are breakdowns. Never add them again.
+- The planning indicator divides **last request input by its reported window**. Below 70% monitor normally, at 70% checkpoint, at 85% consider compaction before a large step. These local thresholds reserve 30% and 15% of the nominal window for planning. They do not measure free space or reproduce Codex automatic compaction. Zero or absent input, invalid capacity and input above capacity suppress the indicator. The December 27 example gives 28,826 / 258,400 = 11.2%. Its 168,387 lifetime tokens play no part.
+- A rollout can identify a turn model. A `thread/started` notification can identify a configured or persisted model. Neither proves which backend ran. Usage notifications alone provide no model or source breakdown. Optional `params.contentTokenCount` on `item/completed` measures the latest completed assistant message only.
+- Observed items count structured `response_item` records or completed notification items since the last observed compaction in the file. User and assistant messages include history, and a user-role record can include injected context. Skills and attachments count explicit typed parts. Tool calls and standalone outputs count separately. Categories can overlap. Missing categories mean no evidence. File bytes do not prove a file was loaded. The recorder describes known guidance, skills, tools, history and attachments separately. No per-source prompt token costs can be inferred.
+
+### Replay without changing the ticket log
+
+```sh
+python3 -B -m unittest discover -s tests
+python3 tickets/workspace.py check
+python3 -B tickets/monitor.py MINIX-004 --once --thread alpha --recorder-thread beta --feed tests/fixtures/monitor/shared.jsonl
+python3 -B tickets/monitor.py MINIX-004 --once --thread alpha --recorder-thread beta --feed tests/fixtures/monitor/shared.jsonl --recorder-feed tests/fixtures/monitor/rollout-2026-12-27T21-04-49-beta.jsonl
+```
+
+The synthetic replays show 11.2% for the lead and 85% or 70% for the recorder. Run previews while the ticket lock is free. For a separate local integration check with the Codex CLI installed, run `python3 -B tickets/MINIX-004/probe.py`. It uses an isolated temporary home and a loopback mock provider. Live verification still requires two genuine host threads. Compare each preview with its own latest usage event, then check the next sample after compaction without copying the feed into evidence.
+
 ## Development evidence
 
 Use the headings in the generated ticket.md in order. Write BDD examples as Given, When, Then. For each success criterion, include the required proof, observed result, replay command where applicable and any outstanding uncertainty. Keep the baseline and current observation on the single lines beginning `Before:` and `After:`. Under HTML artefact keep the report link, `Status:` and `Next:` lines. The report supports plain paragraphs, single-line bullets and inline code. Replace prompts as evidence becomes available. Identify planned work and missing proof explicitly.
