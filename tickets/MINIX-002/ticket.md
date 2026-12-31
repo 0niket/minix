@@ -15,7 +15,9 @@ Learning goal — Explain why a valid boot signature alone cannot prove the CPU 
 - Given a silent guest, when the serial deadline expires, then the harness reports the missing event.
 - Given a guest that emits the expected event, when the same check runs, then it passes and saves the trace.
 
-Acceptance criteria — The same guest check detects silence and accepts the expected serial event.
+- Given either sector, when SeaBIOS hands off, then the memory at 0x7c00 matches the image and the CPU reaches the fixture halt. The silent case must have independent execution evidence.
+
+Acceptance criteria — The same guest check detects silence and accepts the expected serial event. The debugger run independently confirms execution through HLT for both images.
 
 ## Success criteria
 
@@ -46,11 +48,17 @@ Run `python3 tests/test_boot.py -v` from the project root with GNU as, objcopy a
 
 The guest test exercises a teaching fixture. It does not boot a kernel. Run the full suite with `python3 -m unittest discover -s tests` (29 tests passed on Debian).
 
+2026-12-31 · Independent execution proof. Run `python3 tickets/MINIX-002/experiments/verify.py` on Linux with GNU binutils, GDB and qemu-system-i386. This rebuilds both images and repeats the ordinary guest tests before separate debugger runs. Tested with GDB 16.3 and QEMU 10.0.13. Use an isolated host because the debugger listens briefly on loopback.
+
+- At reset the 512 bytes starting at physical 0x7c00 were zero. At a hardware breakpoint at 0000:7c00 they matched each disk image byte for byte. GDB stepped the instructions up to HLT. AX became zero and SP became 0x7c00.
+- After GDB detached, the QEMU monitor reported HLT=1. The silent CPU advanced from 0x7c0a to 0x7c0b and the emitting CPU from 0x7c4b to 0x7c4c. Data writes to COM1 agreed with the debugger and ordinary serial captures (0 and 15 bytes). Inspect each case's debug/verified.txt, gdb.log, monitor.log and loaded.bin.
+- In a disposable copy, replacing `.ifdef EMIT` with `.if 0` caused Boot.test_event to fail for the missing event. All 29 original tests passed unchanged.
+
 ### Before vs after states
 
 Before: The assembler produced a valid sector. Guest behavior was unknown.
 
-After: The silent control meets the deadline without output. The emitting version passes the same event check. Both results retain the exact image and serial trace locally.
+After: Independent debugger runs confirmed both CPUs reached the halt state. The silent control produced no serial data. The emitting version passes the same event check. Both results retain the exact image and serial trace locally.
 
 ### HTML artefact
 
