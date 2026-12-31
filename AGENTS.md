@@ -10,6 +10,15 @@ Where you can run `principles` and none of its hooks is wired, even in a checkou
 
 Without hooks, the agent runs this check manually. See the [README installation guide](README.md#install-the-principles-plugin) for Principles, the tool that tracks changes to project guidance.
 
+## Reference books
+
+Before starting or resuming a ticket, reuse readable local copies. When a reference is missing and ChatGPT Library is available, look it up by title or filename and restore it under the ignored `tmp/` directory. Verify the title, edition and relevant pages. Keep PDFs out of Git.
+
+- Operating systems — `tmp/operating-systems-design-and-implementation-3e.pdf`
+- XP — prefer `tmp/extreme-programming-explained-2e.pdf`. If unavailable, use `tmp/extreme-programming-explained-2e-preview.pdf` ([46-page publisher preview](https://www.informit.com/content/images/9780321278654/samplepages/9780321278654.pdf)).
+
+The XP preview is sufficient to proceed with ticket work. Use its contents list (PDF pages 12–14) to check names and its introduction and examples for context. Follow the project applications below. Identify the preview in the ticket log. If a decision depends on a missing chapter, flag that specific claim for verification against the full edition and continue independent work.
+
 ## Ticket workspaces
 
 Before starting any planned work, create or resume `tickets/<ticketid>/` using the [ticket workflow](tickets/README.md). Read its instructions and logs first. Write the user story, BDD scenarios and success criteria in `ticket.md` before implementation. Follow the [user decision workflow](tickets/README.md#user-decisions). Record only explicit user choices in `decision-log.md`. Always include the date, time and UTC offset for every decision. Ask only when missing context materially affects a choice. Label self-evident reasons as inferred and proceed. Spawn a dedicated [agent log recorder](tickets/README.md#agent-log-monitor) for active ticket work. Have it monitor every five minutes and close the log at handoff. Refresh `evidence.html` with proofs and before and after states before handoff. Run `python3 tickets/workspace.py check` before handoff or commit.
@@ -94,7 +103,7 @@ Use Beck and Andres’s second edition as the reference for the inventory below.
 
 ## Applying XP to the harness
 
-Consult the local engineering reference in `tmp/extreme-programming-explained-2e.pdf`. The principle maps use `learning-` and `engineering-` prefixes. Run `principles list-principles --lines` for the inventory.
+Use the XP edition selected under [Reference books](#reference-books). The principle maps use `learning-` and `engineering-` prefixes. Run `principles list-principles --lines` for the inventory.
 
 Find where work waits, measure the bottleneck, improve it, and measure again. Revisit estimates against completed stories.
 
